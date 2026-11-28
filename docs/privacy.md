@@ -1,42 +1,44 @@
 ---
-title: Media Companion Privacy Policy
+layout: privacy
+lang: zh-Hans
+title: 观影助手隐私政策
 permalink: /privacy.html
 ---
 
-# Media Companion Privacy Policy
+# 观影助手隐私政策
 
-Effective November 28, 2026
+生效日期：2026 年 11 月 29 日
 
-This policy applies to Media Companion (观影助手) on Apple platforms. The services your device contacts and the information it shares depend on the features available in your version and the services you choose to use.
+本政策适用于观影助手。设备会联系哪些服务、向其发送哪些信息，取决于当前版本提供的功能以及你选择使用的服务。
 
-## Your media library, searches, and playback
+## 媒体库、搜索与播放
 
-- **Emby.** When you connect to an Emby server, the app uses the server address and credentials you provide to read your library, media versions, audio tracks, subtitles, and viewing status. It sends changes such as playback progress and watched status to that server according to your settings.
-- **TMDB and film information.** When you search for a title, person, collection, or ID, the app sends the relevant search terms, language, region, and required authentication information to the TMDB endpoint you configured. Your device requests posters and cast photos from the corresponding image service. If you open an external link, such as Douban or IMDb, your device contacts that website.
-- **MoviePilot.** When you add, edit, pause, resume, or cancel a subscription to a title, the app sends the title identifier and the options needed for that action to your configured MoviePilot server. It also reads subscription status from that server.
-- **External playback.** When you select Play, the app passes the playback URL and other information needed to start playback to the external player you choose. The player uses that information to connect to your media server. Playback URLs may contain access credentials. Please keep them private.
-- **Demo mode.** You can browse the sample library and try simulated subscriptions using examples included with the app, without entering credentials for a personal media server.
+- **Emby。** 连接 Emby 服务器后，应用使用你提供的服务器地址和凭据读取媒体库、媒体版本、音轨、字幕及观看状态，并根据你的设置将播放进度和已观看状态等变更发回该服务器。
+- **TMDB 与影视资料。** 按片名、人物、合集或编号搜索时，应用会将相应的搜索内容、语言、地区和必要的身份验证信息发送至你配置的 TMDB 接口。设备向相应的图片服务请求海报和演员照片。打开豆瓣或 IMDb 等外部链接时，设备会访问相应网站。
+- **MoviePilot。** 添加、修改、暂停、恢复或取消某部作品的订阅时，应用会将作品标识和操作所需的选项发送至你配置的 MoviePilot 服务器，也会从该服务器读取订阅状态。
+- **外部播放器。** 选择播放时，应用会将播放地址和启动播放所需的信息传给你选择的外部播放器，由播放器连接你的媒体服务器。播放地址可能含有访问凭据，请妥善保管。
+- **演示模式。** 你可以使用应用自带的示例浏览媒体库、模拟订阅，无需输入个人媒体服务器的凭据。
 
-## Device storage and iCloud
+## 设备存储与 iCloud
 
-Media Companion stores connection settings, preferences, and cached media information on your device. If you enable iCloud sync, the app stores selected language and display preferences, custom lists, manual title corrections, and service connection settings in your Apple Account’s private CloudKit database. Connection settings may include server addresses, access tokens, and API keys. The app writes the synced content to encrypted CloudKit fields.
+观影助手在设备上保存连接设置、偏好设置和缓存的媒体资料。启用 iCloud 同步后，应用会将所选的语言和显示偏好、自定义片单、手动修正的片名，以及服务连接设置写入你 Apple 账户的私有 CloudKit 数据库。连接设置可能包含服务器地址、访问令牌和 API 密钥。同步内容写入 CloudKit 的加密字段。
 
-You can turn off sync in Settings. To remove the cloud copy, choose the option to delete iCloud data. This also turns off sync. Settings already stored on your devices and records held by your media server are kept separately.
+你可以在设置中关闭同步。如要移除云端副本，请选择删除 iCloud 数据，此操作也会关闭同步。设备上的已有设置和媒体服务器上的记录分别保存。
 
-## Purchases and online services
+## 购买与在线服务
 
-In versions that offer Media Companion Pro, Apple processes purchases and restores. The app uses StoreKit to verify your purchase and unlock Pro features. Apple does not provide the developer with your payment card number.
+观影助手 Pro 的购买与恢复由 Apple 处理。应用使用 StoreKit 验证购买并解锁 Pro 功能。Apple 不会向开发者提供你的支付卡号。
 
-When you load or refresh online preset lists, your device requests list data from GitHub. Some distributions also contact GitHub to check for or download app updates.
+应用从 Apple 的 CloudKit 公共数据库读取预置片单。
 
-The servers, image services, and websites your device contacts may receive your IP address and other information needed to process a request. Each service operator determines how long it keeps its request logs.
+设备访问的服务器、图片服务和网站可能收到你的 IP 地址等处理请求所需的信息。请求日志的保留期限由各服务运营方决定。
 
-## Managing and deleting information
+## 管理与删除信息
 
-You can manage service connections and clear cached data in the app. You can manage viewing history on your media server and title subscriptions in MoviePilot. If you manually export a backup, you can delete the file from the location where you saved it. To invalidate an access token, revoke it with the service that issued it.
+你可以在应用内管理服务连接、清理缓存，在媒体服务器上管理观看记录，在 MoviePilot 中管理作品订阅。手动导出的备份可从保存位置删除。如需使访问令牌失效，请在签发令牌的服务中将其撤销。
 
-## User support {#support}
+## 用户支持 {#support}
 
-For help with Media Companion, privacy questions, or a request to delete information you sent to support, [email Media Companion support](mailto:finly@outlook.com).
+如需使用帮助、咨询隐私问题，或要求删除你曾发送给支持人员的信息，请[联系观影助手支持](mailto:finly@outlook.com)。
 
-If you email support, the developer receives your email address and the information you choose to send and uses them to respond to your request. Please leave out passwords, API keys, and playback URLs containing access tokens.
+如果你通过电子邮件联系支持，开发者会收到你的邮件地址及你选择发送的信息，用于回复你的请求。发送前可以查看或移除诊断报告。请勿发送密码、API 密钥或含访问令牌的播放地址。

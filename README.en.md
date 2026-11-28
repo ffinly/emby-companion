@@ -55,7 +55,7 @@ Emby Companion uses that project's preset list definitions. When connected to th
 ### Discover Movies and TV
 
 - **What to Watch:** After connecting Emby, syncing your library, and completing its TMDB metadata, pick movies and TV shows from titles available in Core Lists or your entire library, with unwatched filtering, a full-screen poster wall, and independent light and dark appearance. Collection metadata updates and metadata completion for titles outside your library do not block entry.
-- **Discover through lists:** Browse IMDb, Douban, TMDB, festival, and award lists with rankings and library status. See which lists include a title from its details. Presets follow [Emby Collection Sync](https://github.com/ffinly/emby-collection-sync/blob/main/emby_collection_sync.py); import online lists through “Add TMDB List.”
+- **Discover through lists:** Browse IMDb, Douban, TMDB, festival, and award lists with rankings and library status. See which lists include a title from its details. Refresh preset lists online or import a list through “Add TMDB List.”
 - **Studio discovery:** Explore titles from 48 studio and platform entries across Movie Studios, Animation Studios, Western TV, and Asian TV, with filters and library, watch, and subscription status.
 - **Search titles and people:** Search by title, person, collection name, or ID, including TMDB and IMDb IDs and title links. Leave the title blank to browse popular titles in the selected region. Explore taglines, overviews, ratings, credits, and filmographies, with filters for acting, directing, writing, and other credit roles. Expand a cast or crew member’s other library titles inline in details, or follow links to Douban, IMDb, and TMDB.
 - **Core List Coverage:** Includes tiers 1–3 by default. Select tiers or include and exclude individual lists, then save to update deduplicated statistics. The home page's total unique titles and in-library count still cover all lists. You can also choose which list opens from Home.
@@ -182,7 +182,7 @@ Backups may contain API keys and sign-in information. Keep the file and password
 
 iCloud settings sync is on by default. Devices signed in to the same Apple Account can sync service connections, language settings, custom lists, core list selections, and manual name corrections. Connection credentials are encrypted in your private iCloud storage. Media caches and playback progress are excluded from iCloud sync. Progress reported by your player still syncs to Emby. In Connections & Settings → iCloud Sync, you can turn off sync or delete the cloud copy while keeping your local settings.
 
-Features send requests to your configured services, TMDB, and GitHub. GitHub list-definition and update requests do not include your TMDB API Key or Emby credentials.
+The app contacts your configured services and TMDB as needed. New versions read preset lists from Apple’s public CloudKit database.
 
 Report bugs or suggest features through [GitHub Issues](https://github.com/ffinly/emby-companion/issues/new/choose), choosing the appropriate template.
 

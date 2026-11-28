@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="{{ page.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>{{ page.title | escape }}</title>
+  <style>
+    :root { color-scheme: light dark; font: 100% / 1.65 system-ui, sans-serif; }
+    body { max-width: 48rem; margin: auto; padding: clamp(1rem, 4vw, 3rem); }
+    nav { display: flex; flex-wrap: wrap; gap: .25rem; margin-bottom: 1.5rem; }
+    nav a { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 .8rem; border-radius: .6rem; color: inherit; }
+    nav a[aria-current="true"] { font-weight: 650; background: color-mix(in srgb, CanvasText 10%, Canvas); text-decoration: none; }
+    h1, h2 { line-height: 1.3; }
+    h1 { font-size: clamp(1.75rem, 5vw, 2.3rem); }
+    h2 { margin-top: 1.6em; font-size: 1.35rem; }
+    li + li { margin-top: .4rem; }
+    :focus-visible { outline: 2px solid Highlight; outline-offset: 2px; }
+  </style>
+</head>
+<body>
+  <nav aria-label="Language">
+    {% assign locales = "en,zh-Hans,zh-Hant" | split: "," %}
+    {% assign policies = site.pages | where: "layout", "privacy" %}
+    {% for locale in locales %}
+      {% assign policy = policies | where: "lang", locale | first %}
+      <a href="{{ policy.url | relative_url }}" hreflang="{{ locale }}" lang="{{ locale }}" data-locale="{{ locale }}"{% if page.lang == locale %} aria-current="true"{% endif %}>{% case locale %}{% when "zh-Hans" %}简体中文{% when "en" %}English{% when "zh-Hant" %}繁體中文{% endcase %}</a>
+    {% endfor %}
+  </nav>
+  <main>{{ content }}</main>
+  {% for policy in policies %}
+    {% unless policy.lang == page.lang %}
+    <template data-locale="{{ policy.lang }}">{{ policy.content | markdownify }}</template>
+    {% endunless %}
+  {% endfor %}
+  <script>
+    const main = document.querySelector('main');
+    const nav = document.querySelector('nav');
+    const links = Array.from(nav.querySelectorAll('a'));
+    const initialLocale = document.documentElement.lang;
+    const translations = new Map([[initialLocale, main.innerHTML]]);
+    for (const template of document.querySelectorAll('template[data-locale]')) {
+      translations.set(template.dataset.locale, template.innerHTML);
+    }
+
+    function show(locale) {
+      if (!translations.has(locale)) return false;
+      if (document.documentElement.lang !== locale) {
+        main.innerHTML = translations.get(locale);
+        document.documentElement.lang = locale;
+        document.title = main.querySelector('h1').textContent;
+      }
+      for (const link of links) {
+        if (link.dataset.locale === locale) link.setAttribute('aria-current', 'true');
+        else link.removeAttribute('aria-current');
+      }
+      return true;
+    }
+
+    nav.addEventListener('click', event => {
+      const link = event.target.closest('a');
+      if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      if (!show(link.dataset.locale)) return;
+      event.preventDefault();
+      if (location.href !== link.href) history.pushState(null, '', link.href);
+    });
+    window.addEventListener('popstate', () => {
+      const current = links.find(link => new URL(link.href).pathname === location.pathname);
+      if (current) show(current.dataset.locale);
+    });
+  </script>
+</body>
+</html>
