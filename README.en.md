@@ -16,6 +16,16 @@ Emby Companion is a macOS app for finding your next movie or TV show. Explore cu
 
 This repository provides releases, documentation, and issue tracking. The app is closed source and does not provide media, server accounts, or third-party credentials.
 
+## App Store edition
+
+**Media Companion is now available on the App Store.** TMDB features are free, including browsing charts and lists, exploring studios, and using TMDB search for movies, shows, people, and more. Connecting to Emby media libraries and MoviePilot servers requires an in-app purchase. [App Store download](https://apps.apple.com/app/apple-store/id6839256973?pt=129864094&ct=github&mt=8) The App Store release currently excludes mainland China and the EU.
+
+**Temporary TestFlight access for iOS, macOS, and tvOS** [Join the beta](https://testflight.apple.com/join/637gGQZd) Testers from all regions can use the invitation link. In-app purchases in TestFlight use Apple’s sandbox and do not incur charges.
+
+The Mac App Store edition is under review. The tvOS edition is in development and will also be available on the App Store.
+
+**The macOS version on GitHub will continue to receive updates, and all its current features are free.** Planned support for additional media servers, including Jellyfin and FNTV, will be available exclusively in the App Store edition.
+
 ## Interface Preview
 
 Screenshots show Liquid Glass on macOS 26 or later and automatically switch with the page’s light or dark theme. Earlier versions use the classic appearance.
@@ -48,14 +58,14 @@ Screenshots show Liquid Glass on macOS 26 or later and automatically switch with
 
 To automatically create list-based collections on your Emby server, pair the app with [Emby Collection Sync](https://github.com/ffinly/emby-collection-sync). The script synchronizes lists, organizes Emby collections, and optionally subscribes to missing content through MoviePilot.
 
-Emby Companion uses that project's preset list definitions. When connected to the same Emby server, it can check availability and missing episodes, play titles, and send manual subscription requests. In-app collections are automatically built from library movies using TMDB metadata; custom server collections are not displayed. Either project works independently, or you can combine them into a workflow from list organization to choosing and watching on your Mac.
+Emby Companion reads the project's public list configuration online and keeps the last successful sync on your Mac. When connected to the same Emby server, it can check availability and missing episodes, play titles, and send manual subscription requests. In-app collections are automatically built from library movies using TMDB metadata; custom server collections are not displayed. Either project works independently, or you can combine them into a workflow from list organization to choosing and watching on your Mac.
 
 ## Main Features
 
 ### Discover Movies and TV
 
 - **What to Watch:** After connecting Emby, syncing your library, and completing its TMDB metadata, pick movies and TV shows from titles available in Core Lists or your entire library, with unwatched filtering, a full-screen poster wall, and independent light and dark appearance. Collection metadata updates and metadata completion for titles outside your library do not block entry.
-- **Discover through lists:** Browse IMDb, Douban, TMDB, festival, and award lists with rankings and library status. See which lists include a title from its details. Refresh preset lists online or import a list through “Add TMDB List.”
+- **Discover through lists:** Browse IMDb, Douban, TMDB, festival, and award lists with rankings and library status. See which lists include a title from its details. Presets follow [Emby Collection Sync](https://github.com/ffinly/emby-collection-sync). Import online lists through “Add TMDB List.”
 - **Studio discovery:** Explore titles from 48 studio and platform entries across Movie Studios, Animation Studios, Western TV, and Asian TV, with filters and library, watch, and subscription status.
 - **Search titles and people:** Search by title, person, collection name, or ID, including TMDB and IMDb IDs and title links. Leave the title blank to browse popular titles in the selected region. Explore taglines, overviews, ratings, credits, and filmographies, with filters for acting, directing, writing, and other credit roles. Expand a cast or crew member’s other library titles inline in details, or follow links to Douban, IMDb, and TMDB.
 - **Core List Coverage:** Includes tiers 1–3 by default. Select tiers or include and exclude individual lists, then save to update deduplicated statistics. The home page's total unique titles and in-library count still cover all lists. You can also choose which list opens from Home.
@@ -73,7 +83,6 @@ Emby Companion uses that project's preset list definitions. When connected to th
 
 - **MoviePilot subscriptions:** Connect your own MoviePilot server to request movies missing from your library or seasons with missing episodes. Existing subscriptions are skipped automatically. You can search subscriptions and pause, resume, or cancel them in batches.
 - **Metadata and image caches:** List and library syncs automatically complete TMDB metadata in your selected language for country and genre filters and title details. Connecting Emby also enables caching of person and full-season episode metadata. Images load on demand. Inspect sync results, retry failures, manage caches, or rebuild the local search index. Automatically detect and repair polluted title and person names in the TMDB cache, or correct them manually.
-- **iCloud settings sync:** Use the same service connections, language settings, custom lists, core list selections, and manual name corrections on devices signed in to the same Apple Account.
 - **Backup and restore:** Choose configuration, lists, caches, and preferences for encrypted export and selective restore.
 
 ## Languages and Display
@@ -123,7 +132,7 @@ You can still check for and install updates from within the app.
 
 ### First-Time Setup
 
-On a fresh installation, open Quick Setup from Home to configure services manually, explore the demo, restore a backup file, or choose iCloud Sync to restore saved settings. You’ll be asked to confirm before restoring. If your Mac and iCloud have different settings, you can choose which copy to keep. Existing users can reopen it under “Connections & Settings → About → Quick Setup.”
+On a fresh installation, open Quick Setup from Home to configure services manually, explore the demo, or restore an encrypted backup file. Existing users can reopen it under “Connections & Settings → About → Quick Setup.”
 
 1. **Configure TMDB API:** You can request your own API Key free for personal use. Expand “How to Get an API Key,” follow the steps to open [TMDB API settings](https://www.themoviedb.org/settings/api), read the [API terms](https://www.themoviedb.org/api-terms-of-use), enter the **32-character API Key (v3)**, and click “Test and Save.” Do not enter the longer API Read Access Token.
 2. **Configure Emby Server (optional):** Enter the server address, username, and password, then click “Sign In & Sync Emby.” Your library syncs in the background; Emby Premiere is not required. You can skip Emby and still browse lists, search, and explore studios.
@@ -162,7 +171,7 @@ Multilingual release notes follow the current interface language. Older notes av
 
 “Connections & Settings” provides cache cleanup, local search index rebuilding, and encrypted backups. Clearing local caches does not delete Emby server content. Connection and sign-in information remain, and you can synchronize again afterward. “TMDB Cache Cleanup” can clear search result caches separately while keeping lists, library metadata, and images.
 
-When moving to another device, use iCloud to carry over your settings. To transfer media caches or the current account’s watch history as well, select the corresponding items below when exporting an encrypted backup.
+When moving to another device, export an encrypted backup to transfer your settings. To include media caches or the current account’s watch history, select the corresponding items below.
 
 | Backup Component | Included Data |
 | --- | --- |
@@ -180,9 +189,7 @@ Backups may contain API keys and sign-in information. Keep the file and password
 
 ## Privacy and Feedback
 
-iCloud settings sync is on by default. Devices signed in to the same Apple Account can sync service connections, language settings, custom lists, core list selections, and manual name corrections. Connection credentials are encrypted in your private iCloud storage. Media caches and playback progress are excluded from iCloud sync. Progress reported by your player still syncs to Emby. In Connections & Settings → iCloud Sync, you can turn off sync or delete the cloud copy while keeping your local settings.
-
-The app contacts your configured services and TMDB as needed. New versions read preset lists from Apple’s public CloudKit database.
+Connection information and caches are stored locally. Features send requests to your configured services, TMDB, and GitHub. GitHub list-definition and update requests do not include your TMDB API Key or Emby credentials.
 
 Report bugs or suggest features through [GitHub Issues](https://github.com/ffinly/emby-companion/issues/new/choose), choosing the appropriate template.
 
@@ -208,7 +215,7 @@ Rights to media content, metadata, images, likenesses, and third-party marks bel
 
 ## TMDB Attribution
 
-<a href="https://www.themoviedb.org"><img src="assets/images/tmdb-logo.svg" alt="TMDB" width="120"></a>
+<a href="https://www.themoviedb.org"><img src="assets/images/tmdb-logo.svg" alt="TMDB" width="200"></a>
 
 This product uses the TMDB API but is not endorsed or certified by TMDB.
 
