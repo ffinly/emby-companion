@@ -22,7 +22,7 @@ This repository provides releases, documentation, and issue tracking. The app is
 
 **Temporary TestFlight access for iOS, macOS, and tvOS** [Join the beta](https://testflight.apple.com/join/637gGQZd) Testers from all regions can use the invitation link. In-app purchases in TestFlight use Apple’s sandbox and do not incur charges.
 
-The Mac App Store edition is under review. The tvOS edition is in development and will also be available on the App Store.
+The Mac App Store edition has passed review. The tvOS edition is in development and will also be available on the App Store.
 
 **The macOS version on GitHub will continue to receive updates, and all its current features are free.** Planned support for additional media servers, including Jellyfin and FNTV, will be available exclusively in the App Store edition.
 

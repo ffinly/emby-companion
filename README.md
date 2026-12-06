@@ -22,7 +22,7 @@ Emby 观影助手是一款 macOS 观影工具。从榜单、厂牌和喜欢的�
 
 **TestFlight 临时体验（iOS、macOS、tvOS）** [加入测试](https://testflight.apple.com/join/637gGQZd) 各地区均可通过邀请链接加入。测试版内购使用 Apple 沙盒，不会实际扣费。
 
-macOS 商店版正在审核，tvOS 版仍在开发，后续也会在 App Store 上线。
+macOS 商店版已通过审核。tvOS 版仍在开发，后续也会在 App Store 上线。
 
 **GitHub 发布的 macOS 版会继续更新，现有功能均免费。** 计划中的 Jellyfin、飞牛影视等新媒体服务器支持将仅在 App Store 版提供。
 
