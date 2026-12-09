@@ -24,7 +24,7 @@ Emby 觀影助手是一款 macOS 觀影工具。從榜單、廠牌和喜歡的�
 
 macOS 商店版已通過審核。tvOS 版仍在開發，後續也會在 App Store 上架。
 
-**GitHub 發布的 macOS 版會繼續更新，現有功能均免費。** 計畫中的 Jellyfin、飛牛影視等新媒體伺服器支援將僅在 App Store 版提供。
+**GitHub 發布的 macOS 版會繼續更新，現有功能均免費。** Jellyfin 和飛牛影視已可在 TestFlight 體驗，正式支援將透過 App Store 版提供。
 
 ## 介面預覽
 

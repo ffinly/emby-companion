@@ -24,7 +24,7 @@ This repository provides releases, documentation, and issue tracking. The app is
 
 The Mac App Store edition has passed review. The tvOS edition is in development and will also be available on the App Store.
 
-**The macOS version on GitHub will continue to receive updates, and all its current features are free.** Planned support for additional media servers, including Jellyfin and FNTV, will be available exclusively in the App Store edition.
+**The macOS version on GitHub will continue to receive updates, and all its current features are free.** Jellyfin and FNTV are now available in TestFlight, with stable support planned for the App Store edition.
 
 ## Interface Preview
 
