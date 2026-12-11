@@ -12,19 +12,25 @@ Emby Companion is a macOS app for finding your next movie or TV show. Explore cu
 
 **An Emby server is optional.** Add your own TMDB API Key to browse lists, explore 48 studios and platforms, search titles and people, and view ratings and overviews. Connect Emby and a subscription service whenever you need them.
 
-[Download Latest](https://github.com/ffinly/emby-companion/releases/latest) · [SSPAI article (Chinese)](https://sspai.com/post/116958) · [Release History](https://github.com/ffinly/emby-companion/releases) · [Issues & Suggestions](https://github.com/ffinly/emby-companion/issues/new/choose)
+[Download the GitHub edition (macOS)](https://github.com/ffinly/emby-companion/releases/latest) · [SSPAI article (Chinese)](https://sspai.com/post/116958) · [Release History](https://github.com/ffinly/emby-companion/releases) · [Issues & Suggestions](https://github.com/ffinly/emby-companion/issues/new/choose)
 
 This repository provides releases, documentation, and issue tracking. The app is closed source and does not provide media, server accounts, or third-party credentials.
 
-## App Store edition
+## Download editions
 
-**Media Companion is now available on the App Store.** TMDB features are free, including browsing charts and lists, exploring studios, and using TMDB search for movies, shows, people, and more. Connecting to Emby media libraries and MoviePilot servers requires an in-app purchase. [App Store download](https://apps.apple.com/app/apple-store/id6839256973?pt=129864094&ct=github&mt=8) The App Store release currently excludes mainland China and the EU.
+### GitHub edition (macOS)
 
-**Temporary TestFlight access for iOS, macOS, and tvOS** [Join the beta](https://testflight.apple.com/join/637gGQZd) Testers from all regions can use the invitation link. In-app purchases in TestFlight use Apple’s sandbox and do not incur charges.
+**The GitHub edition is completely free and requires no Pro purchase.** It supports one Emby server with multiple routes. Settings and caches are stored on your Mac, with support for encrypted backups and restores. The App Store edition also offers iCloud sync. Both editions share the same core code and receive shared improvements and applicable fixes.
 
-The Mac App Store edition has passed review. The tvOS edition is in development and will also be available on the App Store.
+We recommend installing one edition per Mac. Both editions use the same URL scheme, so playback progress callbacks and server import links may open the other edition. To switch editions, export a backup first, then open the `.ecbackup` file from the restore screen in the edition you want to use.
 
-**The macOS version on GitHub will continue to receive updates, and all its current features are free.** Jellyfin and FNTV are now available in TestFlight, with stable support planned for the App Store edition.
+### App Store edition
+
+**Media Companion is now available on the App Store.** TMDB features are free, including browsing charts and lists, exploring studios, and using TMDB search for movies, shows, people, and more. Connecting to Emby, Jellyfin, or Fygo TV media libraries and using MoviePilot subscriptions require an in-app purchase to unlock Pro. [App Store download](https://apps.apple.com/app/apple-store/id6839256973?pt=129864094&ct=github&mt=8) The App Store release currently excludes mainland China and the EU.
+
+**TestFlight for iOS and macOS** [Join the beta](https://testflight.apple.com/join/637gGQZd) Testers from all regions can use the invitation link. In-app purchases in TestFlight use Apple’s sandbox and do not incur charges.
+
+The tvOS edition is still in development.
 
 ## Interface Preview
 
@@ -87,9 +93,9 @@ Emby Companion reads the project's public list configuration online and keeps th
 
 ## Languages and Display
 
-Set interface, preset list, TMDB metadata, and poster languages independently under “Connections & Settings → Language.” The interface supports System, Simplified Chinese, Traditional Chinese, and English. List and metadata languages can follow the interface or use any of the three languages independently.
+Set interface, preset list, TMDB metadata, and poster languages independently under “Connections & Settings → Language.” The interface supports 33 languages and can follow your system settings. Preset list and TMDB metadata languages can follow the interface or be selected independently.
 
-List synchronization reads and caches upstream names in all three languages, so switching between cached names needs no new download. Title and person metadata, episode details, and titles shown in sync history follow the **TMDB Metadata Language**, with separate caches for each language. Available Emby data is retained when corresponding metadata is missing. Refreshing metadata updates local data only, leaving server metadata unchanged.
+List synchronization reads and caches the localized names provided upstream, so switching between cached names needs no new download. Title and person metadata, episode details, and titles shown in sync history follow the **TMDB Metadata Language**, with separate caches for each language. Available Emby data is retained when corresponding metadata is missing. Refreshing metadata updates local data only, leaving server metadata unchanged.
 
 Posters can use the original language, Chinese, or English. Cached images are reused; uncached images still require a connection. Library name mapping supports Chinese–English presets and custom display names. Blank mappings keep the original name, and changes apply only within this app.
 
@@ -147,7 +153,7 @@ TMDB and MoviePilot settings can be cleared separately. Sign out of Emby before 
 
 ## Routes and Players
 
-After signing in, add and manage routes under “Connections & Settings → Emby → Multiple Connections.” Routes for the same server and account share the library cache. Set the main synchronization route and default playback route separately, or preview and import settings through an `ecplayer://importserver` link. See “Emby Routes → Import Emby from a Link” in the app for its format.
+After signing in, add and manage routes under “Connections & Settings → Emby → Multiple Connections.” Routes for the same server and account share the library cache. Set the main synchronization route and default playback route separately, or preview and import settings through an `ecplayer://importserver` link. See “Emby Routes → Import Emby from a Link” in the app for its format. If the app reports that your Emby session has expired, sign in again to keep your existing routes and local cache.
 
 | External Player | Versions Supporting Progress Callbacks When the Playback Window Closes |
 | --- | --- |
@@ -179,11 +185,11 @@ When moving to another device, export an encrypted backup to transfer your setti
 | MoviePilot API Settings | Service address and API token |
 | TMDB Lists | List contents, custom lists, list settings, and core list selection |
 | TMDB Cache | Title, collection, episode, person, and episode group metadata and images |
-| Emby Settings | Server, routes, current account, sign-in token, and watch history |
-| Emby Cache | Library, local collections, episodes, episode group selections, and Emby images |
+| Media Server Settings | Server, routes, current account, sign-in token, and watch history |
+| Media Library Backup | Library, local collections, episodes, episode group selections, and Emby images |
 | Preferences | Language, appearance, playback and privacy preferences |
 
-Choose what to export, set a password of at least **eight characters**, and save the `.ecbackup` file. Components for unconfigured services cannot be selected. When importing, choose again from the components included in the backup: configuration, lists, and preferences replace corresponding data, while caches are merged. Core list selection is included with “TMDB Lists.” Watch history is included with “Emby Settings” for the current account only; restore checks the server and account and keeps newer records.
+Choose what to export, set a password of at least **eight characters**, and save the `.ecbackup` file. Components for unconfigured services cannot be selected. When importing, choose again from the components included in the backup: configuration, lists, and preferences replace corresponding data, while caches are merged. Core list selection is included with “TMDB Lists.” Watch history is included with “Media Server Settings” for the current account only; restore checks the server and account and keeps newer records.
 
 Backups may contain API keys and sign-in information. Keep the file and password secure.
 
