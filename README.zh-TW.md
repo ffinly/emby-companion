@@ -34,7 +34,21 @@ tvOS 版仍在開發。
 
 ## 介面預覽
 
-截圖展示 macOS 26 及以上的 Liquid Glass 外觀，並隨頁面的淺色／深色主題自動切換；較早版本使用經典樣式。
+截圖會隨頁面的淺色或深色主題自動切換。
+
+### iPhone（App Store 版）
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/images/iPhone.zh-TW.dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/images/iPhone.zh-TW.png">
+  <img src="assets/images/iPhone.zh-TW.png" alt="觀影助手：iPhone 版截圖">
+</picture>
+
+*瀏覽榜單和片單，搜尋媒體庫，在 TMDB 查看人物作品。*
+
+### macOS
+
+macOS 26 及以上版本採用 Liquid Glass 外觀，較早版本使用經典樣式。
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/images/home.zh-TW.dark.png">

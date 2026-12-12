@@ -34,7 +34,21 @@ The tvOS edition is still in development.
 
 ## Interface Preview
 
-Screenshots show Liquid Glass on macOS 26 or later and automatically switch with the page’s light or dark theme. Earlier versions use the classic appearance.
+Screenshots follow the page’s light or dark theme.
+
+### iPhone (App Store edition)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/images/iPhone.en.dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/images/iPhone.en.png">
+  <img src="assets/images/iPhone.en.png" alt="Media Companion screenshots on iPhone">
+</picture>
+
+*Browse charts and lists, search your media library, and explore filmographies on TMDB.*
+
+### macOS
+
+macOS 26 and later use Liquid Glass. Earlier versions use the classic appearance.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/images/home.en.dark.png">
