@@ -7,23 +7,25 @@ permalink: /privacy.en.html
 
 # Media Companion Privacy Policy
 
-Effective November 29, 2026
+Effective December 12, 2026
 
-This policy applies to Media Companion (观影助手). The services your device contacts and the information it shares depend on the features available in your version and the services you choose to use.
+This policy applies to Media Companion. The services your device contacts and the information it shares depend on the features available in your version and the services you choose to use.
 
-## Your media library, searches, and playback
+## Search, media libraries, and playback
 
-- **Emby.** When you connect to an Emby server, the app uses the server address and credentials you provide to read your library, media versions, audio tracks, subtitles, and viewing status. It sends changes such as playback progress and watched status to that server according to your settings.
-- **TMDB and film information.** When you search for a title, person, collection, or ID, the app sends the relevant search terms, language, region, and required authentication information to the TMDB endpoint you configured. Your device requests posters and cast photos from the corresponding image service. If you open an external link, such as Douban or IMDb, your device contacts that website.
-- **MoviePilot.** When you add, edit, pause, resume, or cancel a subscription to a title, the app sends the title identifier and the options needed for that action to your configured MoviePilot server. It also reads subscription status from that server.
-- **External playback.** When you select Play, the app passes the playback URL and other information needed to start playback to the external player you choose. The player uses that information to connect to your media server. Playback URLs may contain access credentials. Please keep them private.
-- **Demo mode.** You can browse the sample library and try simulated subscriptions using examples included with the app, without entering credentials for a personal media server.
+- **TMDB and film information**: When you search, browse, or sync movie and TV information, the app sends the necessary details to your configured TMDB endpoint. These may include search terms, title or person IDs, language, region, and authentication information. Your device requests posters and cast photos from the corresponding image service. If you open an external link, such as IMDb, your device contacts that website.
+- **Media libraries**: When you connect to a media server such as Emby, Jellyfin, or Fygo TV, the app uses the server address and credentials you provide to read your library, media versions, audio tracks, subtitles, and viewing status. The server may receive a device ID and app version to identify sessions.
+- **Playback and progress sync**: The app passes the playback URL and other information needed to start playback to the external player you choose. It syncs playback progress and watched status to the corresponding media server according to your settings. Playback URLs may contain access credentials. Please keep them private.
+- **MoviePilot**: When you manage subscriptions, the app sends the title ID and the information needed for the requested action to your configured MoviePilot server. It also reads subscription status and history from that server.
+- **Demo mode**: You can browse the sample library and try simulated subscriptions using examples included with the app, without entering credentials for a personal media server.
 
 ## Device storage and iCloud
 
-Media Companion stores connection settings, preferences, and cached media information on your device. If you enable iCloud sync, the app stores selected language and display preferences, custom lists, manual title corrections, and service connection settings in your Apple Account’s private CloudKit database. Connection settings may include server addresses, access tokens, and API keys. The app writes the synced content to encrypted CloudKit fields.
+Media Companion stores connection settings, preferences, and cached media information on your device.
 
-You can turn off sync in Settings. To remove the cloud copy, choose the option to delete iCloud data. This also turns off sync. Settings already stored on your devices and records held by your media server are kept separately.
+If you enable iCloud sync, the app saves information such as your preferences, lists, and service connection details in encrypted fields in your Apple Account’s private CloudKit database. This may include server addresses, access tokens, and API keys.
+
+Turning off sync in Settings keeps the cloud copy. Choosing Delete iCloud Data turns off sync and removes the cloud copy without affecting local settings or records on your media servers.
 
 ## Purchases and online services
 
@@ -41,4 +43,4 @@ You can manage service connections and clear cached data in the app. You can man
 
 For help with Media Companion, privacy questions, or a request to delete information you sent to support, [email Media Companion support](mailto:finly@outlook.com).
 
-If you email support, the developer receives your email address and the information you choose to send and uses them to respond to your request. Please leave out passwords, API keys, and playback URLs containing access tokens.
+If you email support, the developer receives your email address and the information you choose to send and uses them to respond to your request. The app automatically redacts sensitive information from the diagnostic report on your device. We recommend reviewing the report before sending. You can also remove it. Please leave out passwords, API keys, and playback URLs containing access tokens.
