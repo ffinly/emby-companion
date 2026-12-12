@@ -146,9 +146,11 @@ POSSIBILITY OF SUCH DAMAGE.
 
 ## 服务与内容
 
-TMDB 数据、图片和服务标识受其官方条款及各自权利人的权利约束。豆瓣、IMDb、Emby、MoviePilot 和播放器名称及标识归各自权利人所有。软件的专有许可不向用户转授这些内容或服务的权利。
+TMDB 数据、图片和服务标识受其官方条款及各自权利人的权利约束。豆瓣、IMDb、Letterboxd、Trakt、Emby、MoviePilot 和播放器名称及标识归各自权利人所有。软件的专有许可不向用户转授这些内容或服务的权利。
 
-IMDb 标识使用官方 [Brand Toolkit](https://brand.imdb.com/imdb) 中的素材；豆瓣标识来自其官方网站。上述标识仅用于识别跳转目标。
+IMDb 标识使用官方 [Brand Toolkit](https://brand.imdb.com/imdb) 中的素材；豆瓣标识来自其官方网站。[Letterboxd](https://apps.apple.com/us/app/letterboxd/id1054271011) 和 [Trakt](https://apps.apple.com/us/app/id1514873602) 的图标来自各自的 App Store 页面。上述标识仅用于识别对应服务。
+
+MoviePilot 服务标识使用 [MoviePilot-App 的浅色品牌图标](https://github.com/jxxghp/MoviePilot-App/blob/f663ce74219e3939a697f968104a0136529b228e/shared/assets/brand/AppIcon.png)，仅用于标识 MoviePilot 服务。上游仓库提供 [GPL-3.0 许可文本](https://github.com/jxxghp/MoviePilot-App/blob/f663ce74219e3939a697f968104a0136529b228e/LICENSE)。
 
 ## Nuke 14.0.0
 
