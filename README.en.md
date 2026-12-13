@@ -8,29 +8,29 @@
 
 **Elegantly Explore, Subscribe, and Play Your Emby Library**
 
-Emby Companion is a macOS app for finding your next movie or TV show. Explore curated lists, studios, and the work of your favorite actors and directors. Connect Emby to check library availability and missing episodes, then keep watching with your preferred player as progress syncs back to your library.
+The GitHub edition of Emby Companion is a free Mac app for finding your next movie or TV show. Explore curated lists, studios, and the work of your favorite actors and directors. Connect Emby to check library availability and missing episodes, then keep watching with your preferred player as progress syncs back to your library.
 
 **An Emby server is optional.** Add your own TMDB API Key to browse lists, explore 48 studios and platforms, search titles and people, and view ratings and overviews. Connect Emby and a subscription service whenever you need them.
 
-[Download the GitHub edition (macOS)](https://github.com/ffinly/emby-companion/releases/latest) · [SSPAI article (Chinese)](https://sspai.com/post/116958) · [Release History](https://github.com/ffinly/emby-companion/releases) · [Issues & Suggestions](https://github.com/ffinly/emby-companion/issues/new/choose)
+[Download the GitHub edition (Mac)](https://github.com/ffinly/emby-companion/releases/latest) · [SSPAI article (Chinese)](https://sspai.com/post/116958) · [Release History](https://github.com/ffinly/emby-companion/releases) · [Issues & Suggestions](https://github.com/ffinly/emby-companion/issues/new/choose)
 
 This repository provides releases, documentation, and issue tracking. The app is closed source and does not provide media, server accounts, or third-party credentials.
 
 ## Download editions
 
-### GitHub edition (macOS)
+### GitHub edition (Mac)
 
 **The GitHub edition is completely free and requires no Pro purchase.** It supports one Emby server with multiple routes. Settings and caches are stored on your Mac, with support for encrypted backups and restores. The App Store edition also offers iCloud sync. Both editions share the same core code and receive shared improvements and applicable fixes.
 
 We recommend installing one edition per Mac. Both editions use the same URL scheme, so playback progress callbacks and server import links may open the other edition. To switch editions, export a backup first, then open the `.ecbackup` file from the restore screen in the edition you want to use.
 
-### App Store edition
+### App Store edition (iPhone, iPad, Mac)
 
 **Media Companion is now available on the App Store.** TMDB features are free, including browsing charts and lists, exploring studios, and using TMDB search for movies, shows, people, and more. Connecting to Emby, Jellyfin, or Fygo TV media libraries and using MoviePilot subscriptions require an in-app purchase to unlock Pro. The App Store release currently excludes mainland China and the EU. [App Store download](https://apps.apple.com/app/apple-store/id6839256973?pt=129864094&ct=github&mt=8)
 
-**TestFlight for iOS and macOS** Testers from all regions can use the invitation link. In-app purchases in TestFlight use Apple’s sandbox and do not incur charges. [Join the beta](https://testflight.apple.com/join/637gGQZd)
+**TestFlight** Testers from all regions can use the invitation link. In-app purchases in TestFlight use Apple’s sandbox and do not incur charges. [Join the beta](https://testflight.apple.com/join/637gGQZd)
 
-The tvOS edition is still in development.
+The Apple TV edition is still in development.
 
 ## Interface Preview
 
@@ -46,7 +46,7 @@ Screenshots follow the page’s light or dark theme.
 
 *Browse charts and lists, search your media library, and explore filmographies on TMDB.*
 
-### macOS
+### Mac
 
 macOS 26 and later use Liquid Glass. Earlier versions use the classic appearance.
 
@@ -152,7 +152,7 @@ You can still check for and install updates from within the app.
 
 ### First-Time Setup
 
-On a fresh installation, open Quick Setup from Home to configure services manually, explore the demo, or restore an encrypted backup file. Existing users can reopen it under “Connections & Settings → About → Quick Setup.”
+On a fresh installation, open Quick Setup from Home to configure services manually, try Offline Demo, or restore an encrypted backup file. Existing users can reopen it under “Connections & Settings → About → Quick Setup.”
 
 1. **Configure TMDB API:** You can request your own API Key free for personal use. Expand “How to Get an API Key,” follow the steps to open [TMDB API settings](https://www.themoviedb.org/settings/api), read the [API terms](https://www.themoviedb.org/api-terms-of-use), enter the **32-character API Key (v3)**, and click “Test and Save.” Do not enter the longer API Read Access Token.
 2. **Configure Emby Server (optional):** Enter the server address, username, and password, then click “Sign In & Sync Emby.” Your library syncs in the background; Emby Premiere is not required. You can skip Emby and still browse lists, search, and explore studios.
@@ -183,7 +183,7 @@ Open “Connections & Settings → Playback → View Playback Log” to inspect 
 
 ## Software Updates
 
-Check manually or enable automatic checking and downloading under “Connections & Settings → Software Update.” Downloads show progress and can resume after interruption. After verification, you choose when to install and relaunch; failed verification stops installation. If an update fails, you can view and copy diagnostic details for that attempt.
+In the GitHub edition, check for updates manually or enable automatic checks and downloads under “Connections & Settings → Software Update.” Downloads show progress and can resume after interruption. After verification, you choose when to install and relaunch; failed verification stops installation. If an update fails, you can view and copy diagnostic details for that attempt.
 
 Multilingual release notes follow the current interface language. Older notes available in only one language retain their original text.
 

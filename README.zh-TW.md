@@ -8,29 +8,29 @@
 
 **更優雅地探索、訂閱與播放你的 Emby 媒體庫**
 
-Emby 觀影助手是一款 macOS 觀影工具。從榜單、廠牌和喜歡的演員、導演出發，找到下一部想看的電影或劇集；連線 Emby 後，直接核對入庫與缺集，再用熟悉的播放器繼續觀看，進度自動同步回媒體庫。
+Emby 觀影助手的 GitHub 版是一款免費的 Mac 觀影工具。從榜單、廠牌和喜歡的演員、導演出發，找到下一部想看的電影或劇集；連線 Emby 後，直接核對入庫與缺集，再用熟悉的播放器繼續觀看，進度自動同步回媒體庫。
 
 **沒有 Emby 伺服器也可以使用。** 設定自己的 TMDB API Key，即可獨立瀏覽榜單、探索 48 個廠牌與平台、搜尋影視和人物，查看評分與簡介。Emby 與訂閱服務都可依需求連線。
 
-[下載 GitHub 版（macOS）](https://github.com/ffinly/emby-companion/releases/latest) · [少數派介紹](https://sspai.com/post/116958) · [版本記錄](https://github.com/ffinly/emby-companion/releases) · [問題與建議](https://github.com/ffinly/emby-companion/issues/new/choose)
+[下載 GitHub 版（Mac）](https://github.com/ffinly/emby-companion/releases/latest) · [少數派介紹](https://sspai.com/post/116958) · [版本記錄](https://github.com/ffinly/emby-companion/releases) · [問題與建議](https://github.com/ffinly/emby-companion/issues/new/choose)
 
 本儲存庫提供安裝包、使用說明與問題回報；應用程式閉源，不提供影視資源、伺服器帳號或第三方服務憑證。
 
 ## 下載版本
 
-### GitHub 版（macOS）
+### GitHub 版（Mac）
 
 **GitHub 版完全免費，無需購買 Pro。** 支援連線至一個 Emby 伺服器，同一個伺服器可設定多條線路。設定和快取儲存在本機，支援加密備份與還原。App Store 版另提供 iCloud 同步。兩版共用核心程式碼，通用改進和適用的修正會同步。
 
 建議同一台 Mac 只安裝其中一個版本。兩版共用連結協定，播放進度回傳和伺服器匯入連結可能開啟另一版。切換版本時，請先匯出備份，再在目標版本內手動選擇 `.ecbackup` 檔案還原。
 
-### App Store 版
+### App Store 版（iPhone、iPad、Mac）
 
-**觀影助手已在 App Store 上架，歡迎使用。** TMDB 相關功能免費，包括瀏覽榜單和片單、廠牌探索，以及透過 TMDB 搜尋影視與人物等。連線至 Emby、Jellyfin 或飛牛影視（Fygo TV）媒體庫，以及使用 MoviePilot 訂閱，需透過 App 內購買解鎖 Pro。 目前尚未在中國大陸及歐盟地區上架。 [App Store 下載](https://apps.apple.com/app/apple-store/id6839256973?pt=129864094&ct=github&mt=8)
+**觀影助手已在 App Store 上架，歡迎使用。** TMDB 相關功能免費，包括瀏覽榜單和片單、廠牌探索，以及透過 TMDB 搜尋影視與人物等。連線至 Emby、Jellyfin 或飛牛影視（Fygo TV）媒體庫，以及使用 MoviePilot 訂閱，需透過 App 內購買解鎖 Pro。目前尚未在中國大陸及歐盟地區上架。 [App Store 下載](https://apps.apple.com/app/apple-store/id6839256973?pt=129864094&ct=github&mt=8)
 
-**TestFlight（iOS、macOS）** 各地區皆可透過邀請連結加入。測試版內購使用 Apple 沙盒，不會實際扣款。 [加入測試](https://testflight.apple.com/join/637gGQZd)
+**TestFlight** 各地區皆可透過邀請連結加入。測試版內購使用 Apple 沙盒，不會實際扣款。 [加入測試](https://testflight.apple.com/join/637gGQZd)
 
-tvOS 版仍在開發。
+Apple TV 版仍在開發中。
 
 ## 介面預覽
 
@@ -46,7 +46,7 @@ tvOS 版仍在開發。
 
 *瀏覽榜單和片單，搜尋媒體庫，在 TMDB 查看人物作品。*
 
-### macOS
+### Mac
 
 macOS 26 及以上版本採用 Liquid Glass 外觀，較早版本使用經典樣式。
 
@@ -152,7 +152,7 @@ brew install --cask ffinly/tap/emby-companion
 
 ### 首次設定
 
-全新安裝後，首頁會顯示「快速設定」。你可以手動設定、進入示範，或從加密備份檔還原。已有設定的使用者可從「連結與設定 → 關於應用 → 快速設定」重新開啟。
+全新安裝後，首頁會顯示「快速設定」。你可以手動設定、體驗「離線示範」，或從加密備份檔還原。已有設定的使用者可從「連結與設定 → 關於應用 → 快速設定」重新開啟。
 
 1. **設定 TMDB API**：個人使用可免費申請自己的 API Key。展開「如何申請 API Key」，按步驟開啟 [TMDB API 設定](https://www.themoviedb.org/settings/api)，閱讀 [API 使用條款](https://www.themoviedb.org/api-terms-of-use)，將 **32 位 API Key（v3）**填入應用程式，再點「測試並儲存」；不要填更長的 API Read Access Token。
 2. **設定 Emby 伺服器（可選）**：填入伺服器位址、使用者名稱和密碼，點「登入並同步 Emby」。媒體庫會在背景同步，無需 Emby Premiere；沒有 Emby 可以跳過，仍可瀏覽榜單、搜尋和廠牌。
@@ -183,7 +183,7 @@ TMDB 與 MoviePilot 可分別「清除設定」；清除 TMDB 設定需先登出
 
 ## 軟體更新
 
-在「連結與設定 → 軟體更新」手動檢查更新，或啟用自動檢查與下載。下載顯示進度，支援中斷後續傳；驗證通過後由使用者選擇安裝並重新啟動，驗證失敗會停止安裝。失敗時可查看並複製本次更新的診斷詳情。
+使用 GitHub 版時，可在「連結與設定 → 軟體更新」手動檢查更新，或啟用自動檢查與下載。下載顯示進度，支援中斷後續傳；驗證通過後由使用者選擇安裝並重新啟動，驗證失敗會停止安裝。失敗時可查看並複製本次更新的診斷詳情。
 
 支援多語言的更新日誌隨目前介面語言顯示；舊版單語言日誌保留原文。
 
