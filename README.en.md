@@ -12,7 +12,7 @@ The GitHub edition of Emby Companion is a free Mac app for finding your next mov
 
 **An Emby server is optional.** Add your own TMDB API Key to browse lists, explore 48 studios and platforms, search titles and people, and view ratings and overviews. Connect Emby and a subscription service whenever you need them.
 
-[Download the GitHub edition (Mac)](https://github.com/ffinly/emby-companion/releases/latest) · [SSPAI article (Chinese)](https://sspai.com/post/116958) · [Release History](https://github.com/ffinly/emby-companion/releases) · [Issues & Suggestions](https://github.com/ffinly/emby-companion/issues/new/choose)
+[Download the GitHub edition (Mac)](https://github.com/ffinly/emby-companion/releases/latest) · [Website](https://mc.gpt2d.com?utm_source=github) · [SSPAI article (Chinese)](https://sspai.com/post/116958) · [Release History](https://github.com/ffinly/emby-companion/releases) · [Issues & Suggestions](https://github.com/ffinly/emby-companion/issues/new/choose)
 
 This repository provides releases, documentation, and issue tracking. The app is closed source and does not provide media, server accounts, or third-party credentials.
 
@@ -26,7 +26,9 @@ We recommend installing one edition per Mac. Both editions use the same URL sche
 
 ### App Store edition (iPhone, iPad, Mac)
 
-**Media Companion is now available on the App Store.** TMDB features are free, including browsing charts and lists, exploring studios, and using TMDB search for movies, shows, people, and more. Connecting to Emby, Jellyfin, or Fygo TV media libraries and using MoviePilot subscriptions require an in-app purchase to unlock Pro. The App Store release currently excludes mainland China and the EU. [App Store download](https://apps.apple.com/app/apple-store/id6839256973?pt=129864094&ct=github&mt=8)
+**Media Companion is now available on the App Store.** TMDB features are free, including browsing charts and lists, exploring studios, and using TMDB search for movies, shows, people, and more. You need Pro to connect to Emby, Jellyfin, or Fygo TV media libraries or to use MoviePilot subscriptions. Pro is a one-time in-app purchase that supports Family Sharing.
+
+The app is available in all App Store regions except mainland China and Afghanistan. [App Store download](https://apps.apple.com/app/apple-store/id6839256973?pt=129864094&ct=github&mt=8)
 
 **TestFlight** Testers from all regions can use the invitation link. In-app purchases in TestFlight use Apple’s sandbox and do not incur charges. [Join the beta](https://testflight.apple.com/join/637gGQZd)
 

@@ -12,7 +12,7 @@ Emby 觀影助手的 GitHub 版是一款免費的 Mac 觀影工具。從榜單�
 
 **沒有 Emby 伺服器也可以使用。** 設定自己的 TMDB API Key，即可獨立瀏覽榜單、探索 48 個廠牌與平台、搜尋影視和人物，查看評分與簡介。Emby 與訂閱服務都可依需求連線。
 
-[下載 GitHub 版（Mac）](https://github.com/ffinly/emby-companion/releases/latest) · [少數派介紹](https://sspai.com/post/116958) · [版本記錄](https://github.com/ffinly/emby-companion/releases) · [問題與建議](https://github.com/ffinly/emby-companion/issues/new/choose)
+[下載 GitHub 版（Mac）](https://github.com/ffinly/emby-companion/releases/latest) · [官網](https://mc.gpt2d.com?utm_source=github) · [少數派介紹](https://sspai.com/post/116958) · [版本記錄](https://github.com/ffinly/emby-companion/releases) · [問題與建議](https://github.com/ffinly/emby-companion/issues/new/choose)
 
 本儲存庫提供安裝包、使用說明與問題回報；應用程式閉源，不提供影視資源、伺服器帳號或第三方服務憑證。
 
@@ -26,7 +26,9 @@ Emby 觀影助手的 GitHub 版是一款免費的 Mac 觀影工具。從榜單�
 
 ### App Store 版（iPhone、iPad、Mac）
 
-**觀影助手已在 App Store 上架，歡迎使用。** TMDB 相關功能免費，包括瀏覽榜單和片單、廠牌探索，以及透過 TMDB 搜尋影視與人物等。連線至 Emby、Jellyfin 或飛牛影視（Fygo TV）媒體庫，以及使用 MoviePilot 訂閱，需透過 App 內購買解鎖 Pro。目前尚未在中國大陸及歐盟地區上架。 [App Store 下載](https://apps.apple.com/app/apple-store/id6839256973?pt=129864094&ct=github&mt=8)
+**觀影助手已在 App Store 上架，歡迎使用。** TMDB 相關功能免費，包括瀏覽榜單和片單、廠牌探索，以及透過 TMDB 搜尋影視與人物等。連線至 Emby、Jellyfin 或飛牛影視（Fygo TV）媒體庫，以及使用 MoviePilot 訂閱，均需解鎖 Pro。Pro 可在 App 內一次買斷，支援家人共享。
+
+除中國大陸和阿富汗外，其他 App Store 地區皆可下載。 [App Store 下載](https://apps.apple.com/app/apple-store/id6839256973?pt=129864094&ct=github&mt=8)
 
 **TestFlight** 各地區皆可透過邀請連結加入。測試版內購使用 Apple 沙盒，不會實際扣款。 [加入測試](https://testflight.apple.com/join/637gGQZd)
 
