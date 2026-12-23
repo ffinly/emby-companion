@@ -22,11 +22,11 @@ This repository provides releases, documentation, and issue tracking. The app is
 
 **The GitHub edition is completely free and requires no Pro purchase.** It supports one Emby server with multiple routes. Settings and caches are stored on your Mac, with support for encrypted backups and restores. The App Store edition also offers iCloud sync. Both editions share the same core code and receive shared improvements and applicable fixes.
 
-We recommend installing one edition per Mac. Both editions use the same URL scheme, so playback progress callbacks and server import links may open the other edition. To switch editions, export a backup first, then open the `.ecbackup` file from the restore screen in the edition you want to use.
+The GitHub edition uses `ecplayer://` for playback progress callbacks and server imports. Recent App Store and TestFlight builds use `mediacompanion://`. If you also have an older build of Media Companion that uses `ecplayer://`, links may open the wrong app. To switch editions, export a backup first, then open the `.ecbackup` file from the restore screen in the edition you want to use.
 
 ### App Store edition (iPhone, iPad, Mac)
 
-**Media Companion is now available on the App Store.** TMDB features are free, including browsing charts and lists, exploring studios, and using TMDB search for movies, shows, people, and more. You need Pro to connect to Emby, Jellyfin, or Fygo TV media libraries or to use MoviePilot subscriptions. Pro is a one-time in-app purchase that supports Family Sharing.
+**Media Companion is now available on the App Store.** TMDB features are free, including browsing charts and lists, exploring studios, and using TMDB search for movies, shows, people, and more. You need Pro to connect to Emby, Jellyfin, or Fygo TV media libraries or to use subscription services. Pro is a one-time in-app purchase that supports Family Sharing.
 
 The app is available in all App Store regions except mainland China and Afghanistan. [App Store download](https://apps.apple.com/app/apple-store/id6839256973?pt=129864094&ct=github&mt=8)
 
@@ -87,23 +87,28 @@ Emby Companion reads the project's public list configuration online and keeps th
 ### Discover Movies and TV
 
 - **What to Watch:** After connecting Emby, syncing your library, and completing its TMDB metadata, pick movies and TV shows from titles available in Core Lists or your entire library, with unwatched filtering, a full-screen poster wall, and independent light and dark appearance. Collection metadata updates and metadata completion for titles outside your library do not block entry.
+- **List Wall:** See how many titles in each Core List are in your library and how many you’ve watched. Reorder lists in Core List Settings and swipe left or right on the trackpad to turn pages.
 - **Discover through lists:** Browse IMDb, Douban, TMDB, festival, and award lists with rankings and library status. See which lists include a title from its details. Presets follow [Emby Collection Sync](https://github.com/ffinly/emby-collection-sync). Import online lists through “Add TMDB List.”
 - **Studio discovery:** Explore titles from 48 studio and platform entries across Movie Studios, Animation Studios, Western TV, and Asian TV, with filters and library, watch, and subscription status.
 - **Search titles and people:** Search by title, person, collection name, or ID, including TMDB and IMDb IDs and title links. Leave the title blank to browse popular titles in the selected region. Explore taglines, overviews, ratings, credits, and filmographies, with filters for acting, directing, writing, and other credit roles. Expand a cast or crew member’s other library titles inline in details, or follow links to TMDB, IMDb, and Douban. Movie details also link to Letterboxd.
 - **Core List Coverage:** Includes tiers 1–3 by default. Select tiers or include and exclude individual lists, then save to update deduplicated statistics. The home page's total unique titles and in-library count still cover all lists. You can also choose which list opens from Home.
+- **Share posters:** Create posters for titles, lists, people, and collections, then save or share them. For list posters, choose a 3:4 or 9:16 aspect ratio and a light or dark appearance.
 
 ### Your Library and Playback
 
 - **Home and Continue Watching:** Browse Emby libraries and resume the matching media version with your default player and route. Open the full view to see all entries.
 - **Browse your library:** Explore Emby movies, TV shows, seasons, episodes, and playable versions. Filter movies, TV shows, or short films, and manage watch states. Right-click a playback version or episode to view file information and video, audio, and subtitle tracks. In Settings → Appearance, hide watch history and progress, or independently hide Libraries or Continue Watching on Home.
 - **TMDB collections:** Automatically build collections from library movies, browse complete movie lists, check collection completion and missing titles, and use filters, sorting and bulk subscriptions.
+- **Title matching:** If Emby has no TMDB ID for a title, the app tries the IMDb ID first. For TV shows, it can also try the TVDB ID. If there’s no unique match, the app keeps the original Emby metadata.
 - **Episode groups:** When groups are available, view the automatic recommendation or switch groups manually from the season menu in the series playback section. Episode titles and summaries follow the selected group; season and episode numbers and playback order stay the same.
-- **Check availability and missing episodes:** Use synchronized Emby data to check library status and check missing seasons and episodes against the current season arrangement or episode group, including missing episode numbers. Unchecked seasons and unknown totals are identified separately. Checking missing episodes works without MoviePilot; subscribing requires it.
+- **Check availability and missing episodes:** Use synchronized Emby data to check library status and check missing seasons and episodes against the current season arrangement or episode group, including missing episode numbers. Unchecked seasons and unknown totals are identified separately. You can check for missing episodes without connecting a subscription service.
 - **Multiple routes and external players:** Set separate synchronization and playback routes for the same Emby server, then choose a version to launch SenPlayer, Infuse, or VidHub with resume playback and progress callbacks. Matching parts share a version card and Continue Watching entry; select a `PART 1`, `DISC 2`, or other original file marker to resume, with the last-watched part selected by default and full filenames available on hover. Each part keeps its own progress; full-length versions still sync progress with one another.
 
 ### Subscriptions, Caches, and Backups
 
+- **Seerr requests:** Connect your own Seerr server to request a movie or individual seasons of a TV show from its details page. Track progress in Requests.
 - **MoviePilot subscriptions:** Connect your own MoviePilot server to request movies missing from your library or seasons with missing episodes. Existing subscriptions are skipped automatically. You can search subscriptions and pause, resume, or cancel them in batches.
+- **Default service:** When you connect both services, Seerr requests and MoviePilot subscriptions sync independently. Switch the default service in Connections & Settings.
 - **Metadata and image caches:** List and library syncs automatically complete TMDB metadata in your selected language for country and genre filters and title details. Connecting Emby also enables caching of person and full-season episode metadata. Images load on demand. Inspect sync results, retry failures, manage caches, or rebuild the local search index. Automatically detect and repair polluted title and person names in the TMDB cache, or correct them manually.
 - **Backup and restore:** Choose configuration, lists, caches, and preferences for encrypted export and selective restore.
 
@@ -124,7 +129,7 @@ Under “Connections & Settings → Appearance,” choose Automatic (the default
 | ⌘1 / ⌘2 / ⌘3 | Home / TMDB Search / Emby Library |
 | ⌘4 | What to Watch |
 | ⌘5 | Last list or studio visited in this session; opens the default list when none has been visited |
-| ⌘6 | Subscriptions (requires MoviePilot configuration) |
+| ⌘6 | Open Requests (Seerr) or Subscriptions (MoviePilot) for the default service |
 | ⌘, / ⌘R / ⌘F | Settings / Refresh the current page / Search |
 | ⌘[ | Go back; close the current details when open |
 | ⌘] | Go forward in browsing history, when available |
@@ -158,18 +163,20 @@ On a fresh installation, open Quick Setup from Home to configure services manual
 
 1. **Configure TMDB API:** You can request your own API Key free for personal use. Expand “How to Get an API Key,” follow the steps to open [TMDB API settings](https://www.themoviedb.org/settings/api), read the [API terms](https://www.themoviedb.org/api-terms-of-use), enter the **32-character API Key (v3)**, and click “Test and Save.” Do not enter the longer API Read Access Token.
 2. **Configure Emby Server (optional):** Enter the server address, username, and password, then click “Sign In & Sync Emby.” Your library syncs in the background; Emby Premiere is not required. You can skip Emby and still browse lists, search, and explore studios.
-3. **Configure MoviePilot Subscriptions (optional):** Enter the service address and an API token of at least **16 characters**, then click “Test and Save.” Copy the token from MoviePilot's “Settings → System → Basic Settings.” Skip this step if you do not use subscriptions; skipping Emby also skips this step automatically.
+3. **Set up a subscription service (optional):** Choose Seerr or MoviePilot. Skipping Emby also skips this step.
+   - **Seerr:** Enter a trusted Seerr server address and click Continue or press Return. Depending on your server, sign in with an Emby account, a local Seerr account, or a Seerr API key. If detection fails, choose a sign-in method manually using the options on your Seerr sign-in page.
+   - **MoviePilot:** Enter the server address, sign in with your username and password, and enter a verification code if prompted. You can also use an API token of at least **16 characters** from MoviePilot’s Settings → System → Basic Settings.
 4. Once TMDB is configured and the optional steps are configured or skipped, click “Get Started.” Lists and library data continue syncing in the background. To play media, separately install a supported external player listed below.
 
-Keep the default TMDB API and image addresses unless you use your own reverse proxy. “TMDB Proxy” applies only to TMDB metadata, images, and lists; when disabled, TMDB follows the system proxy. Software updates, Emby, and MoviePilot always follow the system proxy.
+Keep the default TMDB API and image addresses unless you use your own reverse proxy. “TMDB Proxy” applies only to TMDB metadata, images, and lists; when disabled, TMDB follows the system proxy. Software updates, Emby, Seerr, and MoviePilot always follow the system proxy.
 
-TMDB and MoviePilot settings can be cleared separately. Sign out of Emby before clearing TMDB settings; proxy settings are kept. Signing out of Emby clears its address, account, token, routes, local library, dedicated images, and search index. TMDB lists, shared caches, MoviePilot settings, and app preferences are kept. Pending playback progress is retained separately and resumes syncing only after signing back in to the original server and account. Media and watch history on the server are not modified.
+You can clear TMDB, Seerr, and MoviePilot settings separately. Sign out of Emby before clearing TMDB settings; proxy settings are kept. Signing out of Emby clears its address, account, token, routes, local library, dedicated images, and search index. TMDB lists, shared caches, subscription service settings, and app preferences are kept. Pending playback progress is retained separately and resumes syncing only after signing back in to the original server and account. Media and watch history on the server are not modified.
 
 <a id="en-emby-routes-and-players"></a>
 
 ## Routes and Players
 
-After signing in, add and manage routes under “Connections & Settings → Emby → Multiple Connections.” Routes for the same server and account share the library cache. Set the main synchronization route and default playback route separately, or preview and import settings through an `ecplayer://importserver` link. See “Emby Routes → Import Emby from a Link” in the app for its format. If the app reports that your Emby session has expired, sign in again to keep your existing routes and local cache.
+After signing in, add and manage routes under “Connections & Settings → Emby → Manage Connections.” Routes for the same server and account share the library cache. Set the main sync route and default playback route separately. To preview and import settings, use `ecplayer://importserver` in the GitHub edition or `mediacompanion://importserver` in recent App Store and TestFlight builds. See the link format under Manage Connections. If your Emby session expires, sign in again to keep your existing routes and local cache.
 
 | External Player | Versions Supporting Progress Callbacks When the Playback Window Closes |
 | --- | --- |
@@ -198,7 +205,7 @@ When moving to another device, export an encrypted backup to transfer your setti
 | Backup Component | Included Data |
 | --- | --- |
 | TMDB API Settings | API address, image address, and API Key |
-| MoviePilot API Settings | Service address and API token |
+| Subscription Server Settings | MoviePilot and Seerr addresses, accounts, sign-in credentials, and default service |
 | TMDB Lists | List contents, custom lists, list settings, and core list selection |
 | TMDB Cache | Title, collection, episode, person, and episode group metadata and images |
 | Media Server Settings | Server, routes, current account, sign-in token, and watch history |
@@ -243,4 +250,4 @@ This product uses the TMDB API but is not endorsed or certified by TMDB.
 
 [The Movie Database](https://www.themoviedb.org) · [API Terms of Use](https://www.themoviedb.org/api-terms-of-use)
 
-The names and marks of Emby, MoviePilot, the players, and TMDB belong to their respective owners. This app is not affiliated with or endorsed by those services.
+The names and marks of Emby, Seerr, MoviePilot, the players, and TMDB belong to their respective owners. This app is not affiliated with or endorsed by those services.
