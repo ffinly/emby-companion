@@ -2,13 +2,13 @@
 
 # Emby Companion
 
-[简体中文](README.md) | [繁體中文](README.zh-TW.md) | **English**
+**English** | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md)
 
 ---
 
 **Elegantly Explore, Subscribe, and Play Your Emby Library**
 
-The GitHub edition of Emby Companion is a free Mac app for finding your next movie or TV show. Explore curated lists, studios, and the work of your favorite actors and directors. Connect Emby to check library availability and missing episodes, then keep watching with your preferred player as progress syncs back to your library.
+Emby Companion is a free, native Mac app for exploring movie and TV lists and syncing your Emby library. See which titles you have and which episodes are missing. Watch directly with the built-in player, request a title through Seerr, or subscribe to it in MoviePilot.
 
 **An Emby server is optional.** Add your own TMDB API Key to browse lists, explore 48 studios and platforms, search titles and people, and view ratings and overviews. Connect Emby and a subscription service whenever you need them.
 
@@ -22,7 +22,7 @@ This repository provides releases, documentation, and issue tracking. The app is
 
 **The GitHub edition is completely free and requires no Pro purchase.** It supports one Emby server with multiple routes. Settings and caches are stored on your Mac, with support for encrypted backups and restores. The App Store edition also offers iCloud sync. Both editions share the same core code and receive shared improvements and applicable fixes.
 
-The GitHub edition uses `ecplayer://` for playback progress callbacks and server imports. Recent App Store and TestFlight builds use `mediacompanion://`. If you also have an older build of Media Companion that uses `ecplayer://`, links may open the wrong app. To switch editions, export a backup first, then open the `.ecbackup` file from the restore screen in the edition you want to use.
+**New in 1.20.0 — Built-in Player.** Choose **Connections & Settings → Playback → Default Player → Built-in Player** to watch without installing another app. SenPlayer, Infuse, and VidHub are still available as external players.
 
 ### App Store edition (iPhone, iPad, Mac)
 
@@ -91,18 +91,21 @@ Emby Companion reads the project's public list configuration online and keeps th
 - **Discover through lists:** Browse IMDb, Douban, TMDB, festival, and award lists with rankings and library status. See which lists include a title from its details. Presets follow [Emby Collection Sync](https://github.com/ffinly/emby-collection-sync). Import online lists through “Add TMDB List.”
 - **Studio discovery:** Explore titles from 48 studio and platform entries across Movie Studios, Animation Studios, Western TV, and Asian TV, with filters and library, watch, and subscription status.
 - **Search titles and people:** Search by title, person, collection name, or ID, including TMDB and IMDb IDs and title links. Leave the title blank to browse popular titles in the selected region. Explore taglines, overviews, ratings, credits, and filmographies, with filters for acting, directing, writing, and other credit roles. Expand a cast or crew member’s other library titles inline in details, or follow links to TMDB, IMDb, and Douban. Movie details also link to Letterboxd.
-- **Core List Coverage:** Includes tiers 1–3 by default. Select tiers or include and exclude individual lists, then save to update deduplicated statistics. The home page's total unique titles and in-library count still cover all lists. You can also choose which list opens from Home.
+- **Core list coverage** counts each title once across the lists you choose. Click the percentage on Home to see those titles in your library.
 - **Share posters:** Create posters for titles, lists, people, and collections, then save or share them. For list posters, choose a 3:4 or 9:16 aspect ratio and a light or dark appearance.
 
 ### Your Library and Playback
 
-- **Home and Continue Watching:** Browse Emby libraries and resume the matching media version with your default player and route. Open the full view to see all entries.
+- **Home and Continue Watching** let you open movies, shows, or collections and resume the version you were watching. The movie total includes shorts.
+- **List filters** let you narrow your library to titles on core lists, other lists, or no lists. Combine this with watch status, year, and genre.
 - **Browse your library:** Explore Emby movies, TV shows, seasons, episodes, and playable versions. Filter movies, TV shows, or short films, and manage watch states. Right-click a playback version or episode to view file information and video, audio, and subtitle tracks. In Settings → Appearance, hide watch history and progress, or independently hide Libraries or Continue Watching on Home.
 - **TMDB collections:** Automatically build collections from library movies, browse complete movie lists, check collection completion and missing titles, and use filters, sorting and bulk subscriptions.
 - **Title matching:** If Emby has no TMDB ID for a title, the app tries the IMDb ID first. For TV shows, it can also try the TVDB ID. If there’s no unique match, the app keeps the original Emby metadata.
 - **Episode groups:** When groups are available, view the automatic recommendation or switch groups manually from the season menu in the series playback section. Episode titles and summaries follow the selected group; season and episode numbers and playback order stay the same.
 - **Check availability and missing episodes:** Use synchronized Emby data to check library status and check missing seasons and episodes against the current season arrangement or episode group, including missing episode numbers. Unchecked seasons and unknown totals are identified separately. You can check for missing episodes without connecting a subscription service.
-- **Multiple routes and external players:** Set separate synchronization and playback routes for the same Emby server, then choose a version to launch SenPlayer, Infuse, or VidHub with resume playback and progress callbacks. Matching parts share a version card and Continue Watching entry; select a `PART 1`, `DISC 2`, or other original file marker to resume, with the last-watched part selected by default and full filenames available on hover. Each part keeps its own progress; full-length versions still sync progress with one another.
+- **Built-in Player** opens in a separate window with full screen, picture in picture, episode and chapter selection, playback speed, audio tracks, and subtitles.
+- **Playback routes** can differ from your sync route on the same Emby server. External players can also report playback progress to Emby.
+- **Multi-part movies** appear once in the version list and Continue Watching. The last part you watched is selected by default. Choose a part by its file marker, such as `PART 1` or `DISC 2`, or hover to see the full filename. Each part keeps its own progress. Full-length versions still sync progress with one another.
 
 ### Subscriptions, Caches, and Backups
 
@@ -139,6 +142,8 @@ Under “Connections & Settings → Appearance,” choose Automatic (the default
 | Esc | Close the current preview, details, or playback dialog; clear selection when no overlay is open |
 | Tab / Shift+Tab | Change playback-dialog options; arrows and hover also select, and clicking outside dismisses |
 
+**In the built-in player**, press Space to pause or resume. Drag upward from the timeline for finer control. Esc cancels an active drag or dismisses the open menu first. Press Esc from the video to exit full screen.
+
 **Inside the full-screen poster wall:** P pauses or resumes drift, and D switches between light and dark. Press Esc on the wall, then press it again within three seconds to return.
 
 On other browsing pages, Space works over both the poster and the text below it. Scrolling retains the selected card. If it leaves the viewport, or keyboard navigation restarts after switching to the mouse, navigation begins at the first fully visible card.
@@ -147,7 +152,7 @@ When a text field has focus, arrow keys, Space, Return, and Esc retain their nor
 
 ## Download and Get Started
 
-Requires **macOS 14 or later**. Universal packages support **Apple Silicon and Intel**. Download the DMG from the [latest Release](https://github.com/ffinly/emby-companion/releases/latest) and drag **Emby Companion.app** to Applications. Quit the old version before replacing it.
+Requires **macOS 14.4 or later**. Universal packages support **Apple Silicon and Intel**. Download the DMG from the [latest Release](https://github.com/ffinly/emby-companion/releases/latest) and drag **Emby Companion.app** to Applications. Quit the old version before replacing it.
 
 You can also install with [Homebrew](https://brew.sh/):
 
@@ -166,7 +171,7 @@ On a fresh installation, open Quick Setup from Home to configure services manual
 3. **Set up a subscription service (optional):** Choose Seerr or MoviePilot. Skipping Emby also skips this step.
    - **Seerr:** Enter a trusted Seerr server address and click Continue or press Return. Depending on your server, sign in with an Emby account, a local Seerr account, or a Seerr API key. If detection fails, choose a sign-in method manually using the options on your Seerr sign-in page.
    - **MoviePilot:** Enter the server address, sign in with your username and password, and enter a verification code if prompted. You can also use an API token of at least **16 characters** from MoviePilot’s Settings → System → Basic Settings.
-4. Once TMDB is configured and the optional steps are configured or skipped, click “Get Started.” Lists and library data continue syncing in the background. To play media, separately install a supported external player listed below.
+4. Click “Get Started” to finish setup. Lists and library data sync in the background. Once Emby is connected, choose the built-in player or an installed external player in **Connections & Settings → Playback → Default Player**.
 
 Keep the default TMDB API and image addresses unless you use your own reverse proxy. “TMDB Proxy” applies only to TMDB metadata, images, and lists; when disabled, TMDB follows the system proxy. Software updates, Emby, Seerr, and MoviePilot always follow the system proxy.
 
@@ -178,15 +183,35 @@ You can clear TMDB, Seerr, and MoviePilot settings separately. Sign out of Emby 
 
 After signing in, add and manage routes under “Connections & Settings → Emby → Manage Connections.” Routes for the same server and account share the library cache. Set the main sync route and default playback route separately. To preview and import settings, use `ecplayer://importserver` in the GitHub edition or `mediacompanion://importserver` in recent App Store and TestFlight builds. See the link format under Manage Connections. If your Emby session expires, sign in again to keep your existing routes and local cache.
 
+### Built-in Player
+
+Choose **Connections & Settings → Playback → Default Player → Built-in Player**. Start a title from its details, your library, or Continue Watching. The player syncs progress with Emby.
+
+| Goal | How it works |
+| --- | --- |
+| Start in full screen | Turn on **Start in Full Screen** in playback settings. Playback opens in a separate window by default. |
+| Watch consecutive episodes | **Autoplay Next Episode** is on by default. The player prefers the same resolution, then the same folder among matching versions. |
+| Skip intros or credits | Both automatic options are off by default. You can skip manually when the player recognizes the corresponding markers. |
+| Pick an episode | The episode list shows progress and available video details. Click an episode to switch. |
+| Adjust subtitles | Size and position carry over to the next episode in the same playback session. |
+
+The player uses [AetherEngine](https://github.com/superuser404notfound/AetherEngine). You can switch to an external player if a particular file gives you trouble.
+
+### External players
+
+Install your preferred external player on your Mac before selecting it.
+
 | External Player | Versions Supporting Progress Callbacks When the Playback Window Closes |
 | --- | --- |
 | SenPlayer | 6.1.1 or later |
 | Infuse | 8.4.7 or later |
 | VidHub | 2.3.5 or later |
 
-Playback progress syncs automatically, with no switch to enable. **Close the playback window to sync progress. Do not quit the player directly.** The app uses only the actual position returned by the player and never estimates progress without a valid callback. If a network error prevents synchronization, retry from the home page. Players must be installed separately.
+Progress callbacks are automatic. **Close the playback window before quitting the external player.** The app only syncs positions reported by that player. You can retry failed syncs from Home.
 
 Keep this app running during playback to maintain the Emby session and playback history. Closing this app’s window keeps heartbeats running; quitting this app or detecting that the player has exited stops them. Valid progress callbacks that arrive later can still be received.
+
+### Playback logs
 
 Open “Connections & Settings → Playback → View Playback Log” to inspect player launches, heartbeats, callbacks, and synchronization. Filter, search, view records by playback request, or export `.log` files. Records and expanded ping details load automatically as you scroll. Successful pings are hidden by default and grouped in the full view. Logs stay on this device for up to seven days and 20,000 entries, excluding playback links and credentials.
 
@@ -240,7 +265,7 @@ Diagnostics automatically hide server addresses, accounts, credentials, file pat
 
 See the [software license](LICENSE.txt) for the application's terms of use.
 
-Rights to media content, metadata, images, likenesses, and third-party marks belong to their respective owners. The independent open-source components used by the app have their own licenses; see [Third-Party Notices](THIRD_PARTY_NOTICES.md). The app's license does not replace the terms of the services you use.
+See **About → Open Source & Credits** for the original license texts. [Third-party notices](THIRD_PARTY_NOTICES.md) cover the playback engine, updater, and other components in the GitHub edition.
 
 ## TMDB Attribution
 

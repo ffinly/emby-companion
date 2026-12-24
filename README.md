@@ -1,230 +1,255 @@
 <p><img src="assets/images/app-icon.png" alt="Emby Companion" width="96" height="96"></p>
 
-# Emby 观影助手
+# Emby Companion
 
-**简体中文** | [繁體中文](README.zh-TW.md) | [English](README.en.md)
+**English** | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md)
 
 ---
 
-**更优雅地探索、订阅与播放你的 Emby 媒体库**
+**Elegantly Explore, Subscribe, and Play Your Emby Library**
 
-Emby 观影助手的 GitHub 版是一款免费的 Mac 观影工具。从榜单、厂牌和喜欢的演员、导演出发，找到下一部想看的电影或剧集；连接 Emby 后，直接核对入库与缺集，再用熟悉的播放器继续观看，进度自动同步回媒体库。
+Emby Companion is a free, native Mac app for exploring movie and TV lists and syncing your Emby library. See which titles you have and which episodes are missing. Watch directly with the built-in player, request a title through Seerr, or subscribe to it in MoviePilot.
 
-**没有 Emby 服务器也可以用。** 配置自己的 TMDB API Key，即可独立浏览榜单、探索 48 个厂牌与平台、搜索影视和人物，查看评分与简介。Emby 与订阅服务都可以按需连接。
+**An Emby server is optional.** Add your own TMDB API Key to browse lists, explore 48 studios and platforms, search titles and people, and view ratings and overviews. Connect Emby and a subscription service whenever you need them.
 
-[下载 GitHub 版（Mac）](https://github.com/ffinly/emby-companion/releases/latest) · [官网](https://mc.gpt2d.com?utm_source=github) · [少数派介绍](https://sspai.com/post/116958) · [版本记录](https://github.com/ffinly/emby-companion/releases) · [问题与建议](https://github.com/ffinly/emby-companion/issues/new/choose)
+[Download the GitHub edition (Mac)](https://github.com/ffinly/emby-companion/releases/latest) · [Website](https://mc.gpt2d.com?utm_source=github) · [SSPAI article (Chinese)](https://sspai.com/post/116958) · [Release History](https://github.com/ffinly/emby-companion/releases) · [Issues & Suggestions](https://github.com/ffinly/emby-companion/issues/new/choose)
 
-本仓库提供安装包、使用说明与问题反馈；应用闭源，不提供影视资源、服务器账号或第三方服务凭证。
+This repository provides releases, documentation, and issue tracking. The app is closed source and does not provide media, server accounts, or third-party credentials.
 
-## 下载版本
+## Download editions
 
-### GitHub 版（Mac）
+### GitHub edition (Mac)
 
-**GitHub 版完全免费，无需购买 Pro。** 支持连接一个 Emby 服务器，同一服务器可配置多条线路。设置和缓存保存在本机，支持加密备份与恢复。App Store 版另提供 iCloud 同步。两版共用核心代码，通用改进和适用的修复会同步。
+**The GitHub edition is completely free and requires no Pro purchase.** It supports one Emby server with multiple routes. Settings and caches are stored on your Mac, with support for encrypted backups and restores. The App Store edition also offers iCloud sync. Both editions share the same core code and receive shared improvements and applicable fixes.
 
-GitHub 版使用 `ecplayer://` 处理播放进度回传和服务器导入，新版 App Store 和 TestFlight 版使用 `mediacompanion://`。如果 Mac 上还装有使用 `ecplayer://` 的旧版观影助手，链接可能打开另一版。切换版本时，请先导出备份，再在目标版本内手动选择 `.ecbackup` 文件恢复。
+**New in 1.20.0 — Built-in Player.** Choose **Connections & Settings → Playback → Default Player → Built-in Player** to watch without installing another app. SenPlayer, Infuse, and VidHub are still available as external players.
 
-### App Store 版（iPhone、iPad、Mac）
+### App Store edition (iPhone, iPad, Mac)
 
-**观影助手已上架 App Store，欢迎使用。** TMDB 相关功能免费，包括浏览榜单和片单、厂牌探索，以及通过 TMDB 搜索影视和人物等。连接 Emby、Jellyfin 或飞牛影视（Fygo TV）媒体库，以及使用订阅服务，均需解锁 Pro。Pro 可在 App 内一次性购买，支持家人共享。
+**Media Companion is now available on the App Store.** TMDB features are free, including browsing charts and lists, exploring studios, and using TMDB search for movies, shows, people, and more. You need Pro to connect to Emby, Jellyfin, or Fygo TV media libraries or to use subscription services. Pro is a one-time in-app purchase that supports Family Sharing.
 
-除中国大陆和阿富汗外，其他 App Store 地区均可下载。 [App Store 下载](https://apps.apple.com/app/apple-store/id6839256973?pt=129864094&ct=github&mt=8)
+The app is available in all App Store regions except mainland China and Afghanistan. [App Store download](https://apps.apple.com/app/apple-store/id6839256973?pt=129864094&ct=github&mt=8)
 
-**TestFlight** 各地区均可通过邀请链接加入。测试版内购使用 Apple 沙盒，不会实际扣费。 [加入测试](https://testflight.apple.com/join/637gGQZd)
+**TestFlight** Testers from all regions can use the invitation link. In-app purchases in TestFlight use Apple’s sandbox and do not incur charges. [Join the beta](https://testflight.apple.com/join/637gGQZd)
 
-Apple TV 版仍在开发中。
+The Apple TV edition is still in development.
 
-## 界面预览
+## Interface Preview
 
-截图随页面的浅色或深色主题自动切换。
+Screenshots follow the page’s light or dark theme.
 
-### iPhone（App Store 版）
+### iPhone (App Store edition)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/images/iPhone.zh-CN.dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/images/iPhone.zh-CN.png">
-  <img src="assets/images/iPhone.zh-CN.png" alt="观影助手：iPhone 版截图">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/images/iPhone.en.dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/images/iPhone.en.png">
+  <img src="assets/images/iPhone.en.png" alt="Media Companion screenshots on iPhone">
 </picture>
 
-*浏览榜单和片单，搜索媒体库，在 TMDB 查看人物作品。*
+*Browse charts and lists, search your media library, and explore filmographies on TMDB.*
 
 ### Mac
 
-macOS 26 及以上版本采用 Liquid Glass 外观，较早版本使用经典样式。
+macOS 26 and later use Liquid Glass. Earlier versions use the classic appearance.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/images/home.zh-CN.dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/images/home.zh-CN.png">
-  <img src="assets/images/home.zh-CN.png" alt="Emby 观影助手：首页厂牌探索">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/images/home.en.dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/images/home.en.png">
+  <img src="assets/images/home.en.png" alt="Emby Companion: Home and studio discovery">
 </picture>
 
-*首页厂牌探索。连接并同步 Emby 后可显示媒体库；有可续播记录时显示“继续观看”。*
+*Explore studios from Home. Connect and sync Emby to show your libraries; Continue Watching appears when resumable items are available.*
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/images/poster-wall.zh-CN.dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/images/poster-wall.zh-CN.png">
-  <img src="assets/images/poster-wall.zh-CN.png" alt="Emby 观影助手：榜单筛选与海报网格">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/images/poster-wall.en.dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/images/poster-wall.en.png">
+  <img src="assets/images/poster-wall.en.png" alt="Emby Companion: list filters and poster grid">
 </picture>
 
-*浏览影视榜单，筛选作品并查看 Emby 入库状态。*
+*Browse movie and TV lists, filter titles, and check availability in your Emby library.*
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/images/what-to-watch.zh-CN.dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/images/what-to-watch.zh-CN.png">
-  <img src="assets/images/what-to-watch.zh-CN.png" alt="Emby 观影助手：选片墙">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/images/what-to-watch.en.dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/images/what-to-watch.en.png">
+  <img src="assets/images/what-to-watch.en.png" alt="Emby Companion: What to Watch">
 </picture>
 
-*选片墙：从核心片单或媒体库，挑选下一部想看的电影或剧集。*
+*What to Watch: Find your next movie or TV show in Core Lists or your library.*
 
-## 配合 Emby Collection Sync 使用
+## Use with Emby Collection Sync
 
-如果你希望在 Emby 服务端按榜单自动创建合集，可配合 [Emby Collection Sync](https://github.com/ffinly/emby-collection-sync) 使用。脚本负责同步片单、整理 Emby 合集，并按配置通过 MoviePilot 自动补片。
+To automatically create list-based collections on your Emby server, pair the app with [Emby Collection Sync](https://github.com/ffinly/emby-collection-sync). The script synchronizes lists, organizes Emby collections, and optionally subscribes to missing content through MoviePilot.
 
-Emby 观影助手在线读取该项目的公开榜单配置，并在本机保留最近一次成功同步的榜单。连接同一 Emby 服务器后，可核对入库与缺集、选片播放或手动订阅。应用内合集根据库内电影使用 TMDB 资料自动建立，不展示服务器自定义合集。两个项目均可独立使用，也可组合成从片单整理到 Mac 选片观看的一套方案。
+Emby Companion reads the project's public list configuration online and keeps the last successful sync on your Mac. When connected to the same Emby server, it can check availability and missing episodes, play titles, and send manual subscription requests. In-app collections are automatically built from library movies using TMDB metadata; custom server collections are not displayed. Either project works independently, or you can combine them into a workflow from list organization to choosing and watching on your Mac.
 
-## 主要功能
+## Main Features
 
-### 发现影视
+### Discover Movies and TV
 
-- **选片墙**：连接 Emby、同步媒体库并补全库内 TMDB 资料后，从核心片单已入库作品或整个媒体库挑选电影和剧集，支持未观看筛选、全屏海报墙及独立深浅色外观。合集资料更新和库外片单资料补全不影响进入。
-- **片单墙**：查看核心片单的入库和观看进度，在“核心片单设置”中调整顺序，用触控板左右滑动翻页。
-- **榜单发现**：浏览 IMDb、豆瓣、TMDB、影展与奖项等榜单，查看排名和入库状态；从作品详情查看收录它的榜单。预置榜单随 [Emby Collection Sync](https://github.com/ffinly/emby-collection-sync) 更新，也可通过“添加 TMDB 片单”导入在线片单。
-- **厂牌探索**：按电影厂牌、动画厂牌、欧美剧集和亚洲剧集浏览 48 个厂牌与平台的作品，支持作品筛选，展示入库、观看和订阅状态。
-- **搜索与人物作品**：按片名、人物、合集名称或编号搜索，支持 TMDB／IMDb 编号及作品链接；片名留空可浏览所选地区的热门影视。查看作品宣传语、简介、评分、演职人员与人物作品集，人物作品支持按演员、导演、编剧等参与身份筛选；详情页可就地展开演职人员的库内其他作品，也可跳转至 TMDB、IMDb 和豆瓣。电影详情页还支持跳转至 Letterboxd。
-- **核心片单入库率**：默认统计第一至第三梯队，支持按级别选择、单独勾选或排除榜单，保存后更新去重统计。首页的全部片单作品数与已入库数量仍按所有片单统计。另可设置首页默认打开的榜单。
-- **分享海报**：为作品、片单、人物和合集制作海报，保存图片或直接分享。片单海报可选 3:4 或 9:16 比例，也可切换浅色和深色外观。
+- **What to Watch:** After connecting Emby, syncing your library, and completing its TMDB metadata, pick movies and TV shows from titles available in Core Lists or your entire library, with unwatched filtering, a full-screen poster wall, and independent light and dark appearance. Collection metadata updates and metadata completion for titles outside your library do not block entry.
+- **List Wall:** See how many titles in each Core List are in your library and how many you’ve watched. Reorder lists in Core List Settings and swipe left or right on the trackpad to turn pages.
+- **Discover through lists:** Browse IMDb, Douban, TMDB, festival, and award lists with rankings and library status. See which lists include a title from its details. Presets follow [Emby Collection Sync](https://github.com/ffinly/emby-collection-sync). Import online lists through “Add TMDB List.”
+- **Studio discovery:** Explore titles from 48 studio and platform entries across Movie Studios, Animation Studios, Western TV, and Asian TV, with filters and library, watch, and subscription status.
+- **Search titles and people:** Search by title, person, collection name, or ID, including TMDB and IMDb IDs and title links. Leave the title blank to browse popular titles in the selected region. Explore taglines, overviews, ratings, credits, and filmographies, with filters for acting, directing, writing, and other credit roles. Expand a cast or crew member’s other library titles inline in details, or follow links to TMDB, IMDb, and Douban. Movie details also link to Letterboxd.
+- **Core list coverage** counts each title once across the lists you choose. Click the percentage on Home to see those titles in your library.
+- **Share posters:** Create posters for titles, lists, people, and collections, then save or share them. For list posters, choose a 3:4 or 9:16 aspect ratio and a light or dark appearance.
 
-### 媒体库与播放
+### Your Library and Playback
 
-- **首页与继续观看**：首页浏览 Emby 媒体库与继续观看，使用默认播放器和线路续播对应版本，支持查看全部。
-- **媒体库与合集**：浏览 Emby 电影、剧集、季度与分集，支持电影／剧集／短片筛选，查看可播放版本并管理观看状态；可从播放版本或分集右键查看文件及视频、音频、字幕轨道信息。在“设置 → 外观”中可隐藏观看记录与进度，也可单独隐藏首页媒体库或“继续观看”。
-- **TMDB 合集**：根据库内电影自动建立合集，查看完整成员、集齐状态与缺少作品，支持筛选、排序及批量订阅。
-- **作品匹配**：Emby 缺少 TMDB ID 时，优先用 IMDb ID 查找。剧集还可用 TVDB ID 查找。无法唯一匹配时保留 Emby 原有资料。
-- **剧集组**：有可用剧集组时，在剧集播放区域的季度菜单中查看自动推荐或手动切换，补全对应的分集标题和简介；季集编号与播放顺序保持不变。
-- **入库与缺集核对**：根据已同步的 Emby 数据展示入库状态，按当前分季或剧集组核对缺季与缺集，并显示缺少的集号。尚未核对或总集数未知时单独提示。无需连接订阅服务即可核对缺集。
-- **多线路与外部播放**：同一 Emby 服务器可分别配置资料同步与播放线路，选择媒体版本后调用 SenPlayer、Infuse 或 VidHub，支持续播与观看进度回传。同版本分段在版本列表和首页继续观看中合并显示，按 `PART 1`、`DISC 2` 等原文件标记选段续播，默认定位上次观看的分段，悬停可查看完整文件名；分段进度各自独立，普通完整版本间仍同步进度。
+- **Home and Continue Watching** let you open movies, shows, or collections and resume the version you were watching. The movie total includes shorts.
+- **List filters** let you narrow your library to titles on core lists, other lists, or no lists. Combine this with watch status, year, and genre.
+- **Browse your library:** Explore Emby movies, TV shows, seasons, episodes, and playable versions. Filter movies, TV shows, or short films, and manage watch states. Right-click a playback version or episode to view file information and video, audio, and subtitle tracks. In Settings → Appearance, hide watch history and progress, or independently hide Libraries or Continue Watching on Home.
+- **TMDB collections:** Automatically build collections from library movies, browse complete movie lists, check collection completion and missing titles, and use filters, sorting and bulk subscriptions.
+- **Title matching:** If Emby has no TMDB ID for a title, the app tries the IMDb ID first. For TV shows, it can also try the TVDB ID. If there’s no unique match, the app keeps the original Emby metadata.
+- **Episode groups:** When groups are available, view the automatic recommendation or switch groups manually from the season menu in the series playback section. Episode titles and summaries follow the selected group; season and episode numbers and playback order stay the same.
+- **Check availability and missing episodes:** Use synchronized Emby data to check library status and check missing seasons and episodes against the current season arrangement or episode group, including missing episode numbers. Unchecked seasons and unknown totals are identified separately. You can check for missing episodes without connecting a subscription service.
+- **Built-in Player** opens in a separate window with full screen, picture in picture, episode and chapter selection, playback speed, audio tracks, and subtitles.
+- **Playback routes** can differ from your sync route on the same Emby server. External players can also report playback progress to Emby.
+- **Multi-part movies** appear once in the version list and Continue Watching. The last part you watched is selected by default. Choose a part by its file marker, such as `PART 1` or `DISC 2`, or hover to see the full filename. Each part keeps its own progress. Full-length versions still sync progress with one another.
 
-### 订阅、缓存与备份
+### Subscriptions, Caches, and Backups
 
-- **Seerr 请求**：连接自己的 Seerr 服务器后，可在作品详情页请求电影或按季请求剧集，在“请求管理”中查看处理进度。
-- **MoviePilot 订阅**：连接自己的 MoviePilot 服务器后，可为未入库的电影或缺集的季度提交订阅。已有订阅会自动跳过。支持搜索订阅，以及批量暂停、恢复或取消订阅。
-- **默认服务**：同时连接 Seerr 和 MoviePilot 时，两边的记录会分别同步。可在“连接与设置”中切换默认服务。
-- **资料与图片缓存**：同步片单与媒体库时自动补全所选语言的 TMDB 资料，供国家、类型筛选与作品详情使用；连接 Emby 后还会缓存人物及整季分集资料，图片按需加载。可查看同步结果、重试失败项，并管理缓存或重建本地搜索索引。支持自动检测与修复 TMDB 缓存中被污染的片名和人物姓名，也可手动修正。
-- **备份与恢复**：按需选择配置、片单、缓存及使用偏好，导出加密备份并选择恢复范围。
+- **Seerr requests:** Connect your own Seerr server to request a movie or individual seasons of a TV show from its details page. Track progress in Requests.
+- **MoviePilot subscriptions:** Connect your own MoviePilot server to request movies missing from your library or seasons with missing episodes. Existing subscriptions are skipped automatically. You can search subscriptions and pause, resume, or cancel them in batches.
+- **Default service:** When you connect both services, Seerr requests and MoviePilot subscriptions sync independently. Switch the default service in Connections & Settings.
+- **Metadata and image caches:** List and library syncs automatically complete TMDB metadata in your selected language for country and genre filters and title details. Connecting Emby also enables caching of person and full-season episode metadata. Images load on demand. Inspect sync results, retry failures, manage caches, or rebuild the local search index. Automatically detect and repair polluted title and person names in the TMDB cache, or correct them manually.
+- **Backup and restore:** Choose configuration, lists, caches, and preferences for encrypted export and selective restore.
 
-## 语言与显示
+## Languages and Display
 
-在“连接与设置 → 语言”分别设置界面、预置片单、TMDB 元数据及海报语言。界面支持 33 种语言，也可跟随系统。预置片单和 TMDB 元数据可跟随界面，也可独立选择语言。
+Set interface, preset list, TMDB metadata, and poster languages independently under “Connections & Settings → Language.” The interface supports 33 languages and can follow your system settings. Preset list and TMDB metadata languages can follow the interface or be selected independently.
 
-榜单同步会读取并缓存上游提供的多语言名称，切换已有名称无需重新下载。影视与人物资料、分集信息及同步历史中的作品名称跟随 **TMDB 元数据语言**，不同语言资料分别缓存；缺少对应资料时保留可用的 Emby 内容。资料刷新只更新本机，不改写服务器元数据。
+List synchronization reads and caches the localized names provided upstream, so switching between cached names needs no new download. Title and person metadata, episode details, and titles shown in sync history follow the **TMDB Metadata Language**, with separate caches for each language. Available Emby data is retained when corresponding metadata is missing. Refreshing metadata updates local data only, leaving server metadata unchanged.
 
-海报可选原语言、中文或英文。已有图片可复用，未缓存图片仍需联网。媒体库名称支持预置中英映射与自定义显示名称，留空保留原名称，仅影响本应用。
+Posters can use the original language, Chinese, or English. Cached images are reused; uncached images still require a connection. Library name mapping supports Chinese–English presets and custom display names. Blank mappings keep the original name, and changes apply only within this app.
 
-在“连接与设置 → 外观”选择外观模式（自动／浅色／深色，默认跟随系统）、调整海报大小，并在支持的系统上切换 Liquid Glass 与经典样式。
+Under “Connections & Settings → Appearance,” choose Automatic (the default, following the system), Light, or Dark mode, adjust poster size, and switch between Liquid Glass and the classic appearance on supported systems.
 
-## 键盘快捷键（macOS）
+## Keyboard Shortcuts (macOS)
 
-| 快捷键 | 操作 |
+| Shortcut | Action |
 | --- | --- |
-| ⌘1 / ⌘2 / ⌘3 | 首页 / TMDB 搜索 / Emby 媒体库 |
-| ⌘4 | 选片墙 |
-| ⌘5 | 本次最后浏览的榜单或厂牌；没有记录时打开默认榜单 |
-| ⌘6 | 打开默认服务的请求管理（Seerr）或订阅管理（MoviePilot） |
-| ⌘, / ⌘R / ⌘F | 设置 / 刷新当前页面 / 搜索 |
-| ⌘[ | 返回上一页；详情中关闭当前详情 |
-| ⌘] | 前进到浏览历史中的下一页（有前进记录时可用） |
-| 方向键 | 在作品与分集卡片间移动选择；预览打开时切换作品 |
-| 空格 | 预览鼠标指向或键盘选中的作品；再按关闭 |
-| 回车 | 打开完整详情；播放弹窗中执行当前选项 |
-| Esc | 关闭当前预览、详情或播放弹窗；无浮层时清除选择 |
-| Tab / Shift+Tab | 切换播放弹窗选项，也支持方向键和鼠标悬停选择；点空白可关闭弹窗 |
+| ⌘1 / ⌘2 / ⌘3 | Home / TMDB Search / Emby Library |
+| ⌘4 | What to Watch |
+| ⌘5 | Last list or studio visited in this session; opens the default list when none has been visited |
+| ⌘6 | Open Requests (Seerr) or Subscriptions (MoviePilot) for the default service |
+| ⌘, / ⌘R / ⌘F | Settings / Refresh the current page / Search |
+| ⌘[ | Go back; close the current details when open |
+| ⌘] | Go forward in browsing history, when available |
+| Arrow keys | Move between title and episode cards; switch titles while previewing |
+| Space | Preview the hovered or keyboard-selected title; press again to close |
+| Return | Open full details; activate the focused option in playback dialogs |
+| Esc | Close the current preview, details, or playback dialog; clear selection when no overlay is open |
+| Tab / Shift+Tab | Change playback-dialog options; arrows and hover also select, and clicking outside dismisses |
 
-**全屏选片墙内**：P 暂停／继续漂移，D 切换深浅色；在墙面上按 Esc 后，3 秒内再按一次返回。
+**In the built-in player**, press Space to pause or resume. Drag upward from the timeline for finer control. Esc cancels an active drag or dismisses the open menu first. Press Esc from the video to exit full screen.
 
-其他浏览页面中，海报和卡片下方文字均支持空格预览。滚动保留键盘选中项；选中卡片移出可视区域，或鼠标接管后重新开始键盘操作时，从当前完整可见的第一张开始。
+**Inside the full-screen poster wall:** P pauses or resumes drift, and D switches between light and dark. Press Esc on the wall, then press it again within three seconds to return.
 
-输入框获得焦点时，方向键、空格、回车和 Esc 保持输入框的原有操作。⌘F 会全选已有搜索文字；回车提交搜索后释放输入焦点，不自动选中结果，按方向键才开始选择。
+On other browsing pages, Space works over both the poster and the text below it. Scrolling retains the selected card. If it leaves the viewport, or keyboard navigation restarts after switching to the mouse, navigation begins at the first fully visible card.
 
-## 下载与初次使用
+When a text field has focus, arrow keys, Space, Return, and Esc retain their normal text-field behavior. ⌘F selects all existing search text. Submitting a search releases text focus without selecting a result; press an arrow key to start selecting cards.
 
-需要 **macOS 14 或更高版本**，通用安装包支持 **Apple Silicon 与 Intel**。从 [最新 Release](https://github.com/ffinly/emby-companion/releases/latest) 下载 DMG，将 **Emby Companion.app** 拖入“应用程序”；替换旧版前先退出应用。
+## Download and Get Started
 
-也可以通过 [Homebrew](https://brew.sh/) 安装：
+Requires **macOS 14.4 or later**. Universal packages support **Apple Silicon and Intel**. Download the DMG from the [latest Release](https://github.com/ffinly/emby-companion/releases/latest) and drag **Emby Companion.app** to Applications. Quit the old version before replacing it.
+
+You can also install with [Homebrew](https://brew.sh/):
 
 ```bash
 brew install --cask ffinly/tap/emby-companion
 ```
 
-安装后仍可在应用内检查和安装更新。
+You can still check for and install updates from within the app.
 
-### 首次配置
+### First-Time Setup
 
-全新安装后，首页会显示「快速设置」。你可以手动配置、体验「离线演示」，或从加密备份文件恢复。已有配置的用户可从「连接与设置 → 关于应用 → 快速设置」重新打开。
+On a fresh installation, open Quick Setup from Home to configure services manually, try Offline Demo, or restore an encrypted backup file. Existing users can reopen it under “Connections & Settings → About → Quick Setup.”
 
-1. **配置 TMDB API**：个人使用可免费申请自己的 API Key。展开“如何申请 API Key”，按步骤打开 [TMDB API 设置](https://www.themoviedb.org/settings/api)，阅读 [API 使用条款](https://www.themoviedb.org/api-terms-of-use)，将 **32 位 API Key（v3）**填入应用，再点“测试并保存”；不要填更长的 API Read Access Token。
-2. **配置 Emby 服务器（可选）**：填写服务器地址、用户名和密码，点“登录并同步 Emby”。媒体库会在后台同步，无需 Emby Premiere；没有 Emby 可以跳过，仍可浏览榜单、搜索和厂牌。
-3. **配置订阅服务（可选）**：选择 Seerr 或 MoviePilot。跳过 Emby 时，这一步也会自动跳过。
-   - **Seerr**：先填写可信的 Seerr 服务地址，点“继续”或按回车。根据服务器提供的选项，使用 Emby 账号、Seerr 本地账号或 Seerr API Key 登录。若检测失败，可参照 Seerr 网页端手动选择登录方式。
-   - **MoviePilot**：填写服务地址，使用账号和密码登录。如有提示，输入验证码。也可使用至少 **16 位**的 API 令牌，令牌可从 MoviePilot“设定 → 系统 → 基础设置”复制。
-4. TMDB 配置完成，且可选步骤已配置或跳过后，点“开始使用”。榜单与媒体库数据继续在后台同步；需要播放时，请另行安装下方支持的外部播放器。
+1. **Configure TMDB API:** You can request your own API Key free for personal use. Expand “How to Get an API Key,” follow the steps to open [TMDB API settings](https://www.themoviedb.org/settings/api), read the [API terms](https://www.themoviedb.org/api-terms-of-use), enter the **32-character API Key (v3)**, and click “Test and Save.” Do not enter the longer API Read Access Token.
+2. **Configure Emby Server (optional):** Enter the server address, username, and password, then click “Sign In & Sync Emby.” Your library syncs in the background; Emby Premiere is not required. You can skip Emby and still browse lists, search, and explore studios.
+3. **Set up a subscription service (optional):** Choose Seerr or MoviePilot. Skipping Emby also skips this step.
+   - **Seerr:** Enter a trusted Seerr server address and click Continue or press Return. Depending on your server, sign in with an Emby account, a local Seerr account, or a Seerr API key. If detection fails, choose a sign-in method manually using the options on your Seerr sign-in page.
+   - **MoviePilot:** Enter the server address, sign in with your username and password, and enter a verification code if prompted. You can also use an API token of at least **16 characters** from MoviePilot’s Settings → System → Basic Settings.
+4. Click “Get Started” to finish setup. Lists and library data sync in the background. Once Emby is connected, choose the built-in player or an installed external player in **Connections & Settings → Playback → Default Player**.
 
-TMDB 的 API 地址与图片地址通常保持默认，仅使用自建反向代理时修改。“TMDB 代理”仅用于 TMDB 资料、图片和片单；未启用时跟随系统代理。软件更新、Emby、Seerr 与 MoviePilot 始终跟随系统代理。
+Keep the default TMDB API and image addresses unless you use your own reverse proxy. “TMDB Proxy” applies only to TMDB metadata, images, and lists; when disabled, TMDB follows the system proxy. Software updates, Emby, Seerr, and MoviePilot always follow the system proxy.
 
-可分别清除 TMDB、Seerr 和 MoviePilot 的配置。清除 TMDB 配置需先退出 Emby，代理设置会保留。退出 Emby 会清除其地址、账号、令牌、线路及本机媒体库、专属图片和搜索索引，保留 TMDB 片单、共享缓存、订阅服务配置与应用偏好。尚未回传的播放进度单独保留，重新登录原服务器与账号后继续同步，不修改服务器上的媒体或观看记录。
+You can clear TMDB, Seerr, and MoviePilot settings separately. Sign out of Emby before clearing TMDB settings; proxy settings are kept. Signing out of Emby clears its address, account, token, routes, local library, dedicated images, and search index. TMDB lists, shared caches, subscription service settings, and app preferences are kept. Pending playback progress is retained separately and resumes syncing only after signing back in to the original server and account. Media and watch history on the server are not modified.
 
-<a id="zh-hans-emby-routes-and-players"></a>
+<a id="en-emby-routes-and-players"></a>
 
-## 线路与播放器
+## Routes and Players
 
-登录后，在“连接与设置 → Emby → 线路管理”添加和管理线路。同一服务器与账号的多条线路共用媒体库缓存，可分别指定同步主线路与默认播放线路。通过链接预览并导入配置时，GitHub 版使用 `ecplayer://importserver`，新版 App Store 和 TestFlight 版使用 `mediacompanion://importserver`。格式见“线路管理 → 通过链接导入 Emby 服务器”。如果应用提示 Emby 登录已失效，可重新登录并沿用现有线路和本地缓存。
+After signing in, add and manage routes under “Connections & Settings → Emby → Manage Connections.” Routes for the same server and account share the library cache. Set the main sync route and default playback route separately. To preview and import settings, use `ecplayer://importserver` in the GitHub edition or `mediacompanion://importserver` in recent App Store and TestFlight builds. See the link format under Manage Connections. If your Emby session expires, sign in again to keep your existing routes and local cache.
 
-| 外部播放器 | 支持关闭播放窗口后回传进度的版本 |
+### Built-in Player
+
+Choose **Connections & Settings → Playback → Default Player → Built-in Player**. Start a title from its details, your library, or Continue Watching. The player syncs progress with Emby.
+
+| Goal | How it works |
 | --- | --- |
-| SenPlayer | 6.1.1 及以上 |
-| Infuse | 8.4.7 及以上 |
-| VidHub | 2.3.5 及以上 |
+| Start in full screen | Turn on **Start in Full Screen** in playback settings. Playback opens in a separate window by default. |
+| Watch consecutive episodes | **Autoplay Next Episode** is on by default. The player prefers the same resolution, then the same folder among matching versions. |
+| Skip intros or credits | Both automatic options are off by default. You can skip manually when the player recognizes the corresponding markers. |
+| Pick an episode | The episode list shows progress and available video details. Click an episode to switch. |
+| Adjust subtitles | Size and position carry over to the next episode in the same playback session. |
 
-播放进度自动同步，无需开启开关。**关闭播放窗口即可同步进度，请勿直接退出播放器。** 应用仅使用播放器回传的实际位置；未收到有效回调时不会推算进度，网络异常导致同步失败时可在首页重试。播放器需自行安装。
+The player uses [AetherEngine](https://github.com/superuser404notfound/AetherEngine). You can switch to an external player if a particular file gives you trouble.
 
-播放期间建议保持本程序运行，以维持 Emby 会话与播放历史。仅关闭本程序窗口不影响保活；完全退出本程序或检测到播放器退出后会停止保活，但仍可接收稍后到达的有效进度回调。
+### External players
 
-在“连接与设置 → 播放 → 查看播放日志”查看播放器调用、保活、回调与同步记录，支持筛选、搜索、按播放请求查看及导出 `.log`。记录与展开的 Ping 明细随滚动自动加载；成功 Ping 默认隐藏，在全部视图中合并显示。日志仅保存在本机，保留最近 7 天、最多 20,000 条，不记录播放链接与密钥。
+Install your preferred external player on your Mac before selecting it.
 
-## 软件更新
-
-使用 GitHub 版时，可在“连接与设置 → 软件更新”手动检查更新，或启用自动检查与下载。下载显示进度，支持中断后续传；校验通过后由用户选择安装并重新启动，校验失败会停止安装。失败时可查看并复制本次更新的诊断详情。
-
-支持多语言的升级日志随当前界面语言显示；旧版单语言日志保留原文。
-
-## 缓存与备份
-
-“连接与设置”提供缓存清理、本地搜索索引重建及加密备份。清理本地缓存不删除 Emby 服务器内容，连接与登录信息保留；之后可重新同步。“TMDB 缓存清理”可单独清除搜索结果缓存，保留片单、媒体库资料与图片。
-
-换设备时，可以导出加密备份迁移设置。要同时迁移媒体缓存或当前账号的观看记录，请勾选下表中的对应项目。
-
-| 备份内容 | 包含的数据 |
+| External Player | Versions Supporting Progress Callbacks When the Playback Window Closes |
 | --- | --- |
-| TMDB API 配置 | API 地址、图片地址与 API Key |
-| 订阅服务器配置 | MoviePilot、Seerr 的地址、账号、登录凭据和默认服务 |
-| TMDB 榜单 | 榜单内容、自定义片单、片单设置与核心片单范围 |
-| TMDB 缓存 | 影视、合集、分集、人物与剧集组资料及图片 |
-| 媒体服务器配置 | 服务器、线路、当前账号、登录令牌及观看记录 |
-| 媒体库备份 | 媒体库、本地合集、分集、剧集组选择及 Emby 图片 |
-| 使用偏好 | 语言、外观、播放与隐私偏好 |
+| SenPlayer | 6.1.1 or later |
+| Infuse | 8.4.7 or later |
+| VidHub | 2.3.5 or later |
 
-导出时选择内容，设置至少 **8 个字符**的密码，保存为 `.ecbackup`；未配置服务对应的项目不可选择。恢复时可再次选择备份中包含的范围：配置、榜单与偏好替换对应内容，缓存合并。核心片单配置随“TMDB 榜单”备份；观看记录随“媒体服务器配置”备份，仅包含当前账号，恢复时核对服务器与账号并保留较新的记录。
+Progress callbacks are automatic. **Close the playback window before quitting the external player.** The app only syncs positions reported by that player. You can retry failed syncs from Home.
 
-备份可能包含 API 密钥与登录信息，请妥善保管文件和密码。
+Keep this app running during playback to maintain the Emby session and playback history. Closing this app’s window keeps heartbeats running; quitting this app or detecting that the player has exited stops them. Valid progress callbacks that arrive later can still be received.
 
-## 隐私与反馈
+### Playback logs
 
-连接信息与缓存保存在本机。应用根据功能向你配置的服务、TMDB 和 GitHub 请求数据；GitHub 榜单配置与更新请求不携带 TMDB API Key 或 Emby 登录凭证。
+Open “Connections & Settings → Playback → View Playback Log” to inspect player launches, heartbeats, callbacks, and synchronization. Filter, search, view records by playback request, or export `.log` files. Records and expanded ping details load automatically as you scroll. Successful pings are hidden by default and grouped in the full view. Logs stay on this device for up to seven days and 20,000 entries, excluding playback links and credentials.
 
-遇到问题或有功能建议，欢迎通过 [GitHub Issues](https://github.com/ffinly/emby-companion/issues/new/choose) 选择对应模板提交。
+## Software Updates
 
-反馈问题时，可在“连接与设置 → 关于应用”点“导出诊断信息”，附上生成的 `.txt` 文件、操作步骤及错误截图。诊断文件汇总版本、配置概况、缓存与同步状态、最近错误、更新诊断，以及最近最多 **10 次播放**的日志（连续成功 Ping 合并汇总），不发起新的网络请求。
+In the GitHub edition, check for updates manually or enable automatic checks and downloads under “Connections & Settings → Software Update.” Downloads show progress and can resume after interruption. After verification, you choose when to install and relaunch; failed verification stops installation. If an update fails, you can view and copy diagnostic details for that attempt.
 
-诊断文件自动隐藏服务器地址、账号、凭据、文件路径及作品编号，作品标题替换为同一文件内一致的代号；文字跟随导出时的界面语言。应用内播放日志及其单独导出仍保留真实标题，分享这些日志或截图前，请自行隐藏观看内容与私人信息。
+Multilingual release notes follow the current interface language. Older notes available in only one language retain their original text.
+
+## Caches and Backups
+
+“Connections & Settings” provides cache cleanup, local search index rebuilding, and encrypted backups. Clearing local caches does not delete Emby server content. Connection and sign-in information remain, and you can synchronize again afterward. “TMDB Cache Cleanup” can clear search result caches separately while keeping lists, library metadata, and images.
+
+When moving to another device, export an encrypted backup to transfer your settings. To include media caches or the current account’s watch history, select the corresponding items below.
+
+| Backup Component | Included Data |
+| --- | --- |
+| TMDB API Settings | API address, image address, and API Key |
+| Subscription Server Settings | MoviePilot and Seerr addresses, accounts, sign-in credentials, and default service |
+| TMDB Lists | List contents, custom lists, list settings, and core list selection |
+| TMDB Cache | Title, collection, episode, person, and episode group metadata and images |
+| Media Server Settings | Server, routes, current account, sign-in token, and watch history |
+| Media Library Backup | Library, local collections, episodes, episode group selections, and Emby images |
+| Preferences | Language, appearance, playback and privacy preferences |
+
+Choose what to export, set a password of at least **eight characters**, and save the `.ecbackup` file. Components for unconfigured services cannot be selected. When importing, choose again from the components included in the backup: configuration, lists, and preferences replace corresponding data, while caches are merged. Core list selection is included with “TMDB Lists.” Watch history is included with “Media Server Settings” for the current account only; restore checks the server and account and keeps newer records.
+
+Backups may contain API keys and sign-in information. Keep the file and password secure.
+
+## Privacy and Feedback
+
+Connection information and caches are stored locally. Features send requests to your configured services, TMDB, and GitHub. GitHub list-definition and update requests do not include your TMDB API Key or Emby credentials.
+
+Report bugs or suggest features through [GitHub Issues](https://github.com/ffinly/emby-companion/issues/new/choose), choosing the appropriate template.
+
+When reporting issues, click “Export Diagnostics” under “Connections & Settings → About” and attach the generated `.txt` file, steps to reproduce, and an error screenshot. The file summarizes the version, configuration, cache and sync status, recent errors, update diagnostics, and logs from up to the **10 most recent playback sessions**, with consecutive successful pings summarized. Exporting makes no new network requests.
+
+Diagnostics automatically hide server addresses, accounts, credentials, file paths, and title identifiers. Title names are replaced with consistent aliases within each file, and text follows the interface language at export time. The in-app playback logs and their separate export retain real titles; hide viewing content and private information before sharing those logs or screenshots.
 
 ## 📈 Star History
 
@@ -236,20 +261,18 @@ TMDB 的 API 地址与图片地址通常保持默认，仅使用自建反向代�
   </picture>
 </a>
 
-## 许可与第三方说明
+## License and Third-Party Notices
 
-软件使用条款见[使用许可](LICENSE.txt)。
+See the [software license](LICENSE.txt) for the application's terms of use.
 
-影视内容、资料、图片、人物肖像及第三方标识的权利归各自权利人所有。应用使用的独立开源组件适用各自许可，详见 [第三方说明](THIRD_PARTY_NOTICES.md)。本软件的使用许可不替代相关服务的使用条款。
+See **About → Open Source & Credits** for the original license texts. [Third-party notices](THIRD_PARTY_NOTICES.md) cover the playback engine, updater, and other components in the GitHub edition.
 
-## TMDB 署名
+## TMDB Attribution
 
 <a href="https://www.themoviedb.org"><img src="assets/images/tmdb-logo.svg" alt="TMDB" width="200"></a>
 
-本产品使用 TMDB API，但未经 TMDB 认可或认证。
-
 This product uses the TMDB API but is not endorsed or certified by TMDB.
 
-[The Movie Database](https://www.themoviedb.org) · [API 使用条款](https://www.themoviedb.org/api-terms-of-use)
+[The Movie Database](https://www.themoviedb.org) · [API Terms of Use](https://www.themoviedb.org/api-terms-of-use)
 
-Emby、Seerr、MoviePilot、各播放器及 TMDB 的名称和标识归各自权利人所有。本应用与这些服务的运营方无隶属或认证关系。
+The names and marks of Emby, Seerr, MoviePilot, the players, and TMDB belong to their respective owners. This app is not affiliated with or endorsed by those services.

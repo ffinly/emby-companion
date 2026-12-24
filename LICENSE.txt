@@ -1,21 +1,21 @@
-Emby Companion 专有软件许可
+Emby Companion Proprietary Software License
 
-© 2026 Finly. 保留所有权利。
+© 2026 Finly. All rights reserved.
 
-1. 使用许可
-Finly 授予您免费、非独占、不可转让的有限许可，仅供您以个人身份在自己合法控制的设备上安装和使用官方发布的 Emby Companion，且仅限非商业用途。软件未提供开源许可，购买设备或下载软件不构成软件所有权转让。
+1. License Grant
+Finly grants you a limited, non-exclusive, non-transferable license, free of charge, to install and use official releases of Emby Companion on devices you lawfully control, solely for your personal, non-commercial use. The software is not licensed as open source. Buying a device or downloading the software does not transfer ownership of the software to you.
 
-2. 限制
-未经 Finly 事先书面许可，不得销售、出租、收费提供、将本软件用于商业服务或其他商业用途，不得修改后重新发布、冒充官方版本，或将其作为其他产品的一部分分发。分享请优先提供官方发布页面链接。除适用法律另有强制规定或独立的第三方许可明确允许外，不得复制源码、反编译或逆向工程。
+2. Restrictions
+Without Finly’s prior written permission, you may not sell, rent, or provide the software for a fee, use it to provide commercial services or for any other commercial purpose, redistribute modified versions, pass off an unofficial version as an official release, or distribute the software as part of another product. When sharing the software, please use a link to the official release page whenever possible. You may not copy the source code, decompile the software, or reverse engineer it except to the extent required by applicable law or expressly permitted by a separate third-party license.
 
-3. 第三方权利
-本许可只覆盖 Finly 有权许可的应用部分。第三方服务、资料、图片、商标及独立软件组件的权利归各自权利人所有，受其各自条款或许可约束；本许可不限制您根据相关第三方许可享有的权利。本软件的免费使用许可不向您授予 TMDB、Emby、MoviePilot 或播放器服务的使用授权。
+3. Third-Party Rights
+This license covers only the parts of the app that Finly has the right to license. Rights to third-party services, materials, images, trademarks, and independent software components belong to their respective owners and are subject to their own terms or licenses. This license does not limit your rights under applicable third-party licenses. The free license to use this software does not authorize you to use TMDB, Emby, MoviePilot, or media player services.
 
-4. 用户责任
-请仅连接您有权使用的服务器和服务，并遵守其使用条款及适用法律。您负责保管自己的账号、API Key 和代理凭证，核实媒体及资料的使用权限。
+4. Your Responsibilities
+Connect only to servers and services you are authorized to use, and comply with their terms of use and applicable law. You are responsible for safeguarding your accounts, API keys, and proxy credentials and for verifying that you have permission to use the media and materials you access.
 
-5. 无担保及责任限制
-在适用法律允许的范围内，本软件按现状提供，不承诺持续可用、无错误或满足特定用途。请保留重要数据备份。Finly 的责任以适用法律允许的范围为限；本条不排除依法不得排除的责任或消费者权利。
+5. Disclaimer of Warranties and Limitation of Liability
+To the extent permitted by applicable law, the software is provided as is, without any guarantee of uninterrupted availability, error-free operation, or fitness for a particular purpose. Please keep backups of important data. Finly’s liability is limited to the extent permitted by applicable law. This section does not exclude any liability or consumer rights that cannot lawfully be excluded.
 
-6. 终止
-违反本许可时，您应停止使用并删除本软件。第三方条款或服务授权终止时，相关内容与服务使用应按其条款处理。需要本许可之外的用途，请先通过官方项目联系 Finly。
+6. Termination
+If you breach this license, you must stop using the software and delete it. If third-party terms or service authorizations terminate, the applicable third-party terms govern your use of the related content and services. For any use beyond the scope of this license, please contact Finly in advance through the official project page.
