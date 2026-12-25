@@ -22,7 +22,7 @@ This repository provides releases, documentation, and issue tracking. The app is
 
 **The GitHub edition is completely free and requires no Pro purchase.** It supports one Emby server with multiple routes. Settings and caches are stored on your Mac, with support for encrypted backups and restores. The App Store edition also offers iCloud sync. Both editions share the same core code and receive shared improvements and applicable fixes.
 
-**New in 1.20.0 — Built-in Player.** Choose **Connections & Settings → Playback → Default Player → Built-in Player** to watch without installing another app. SenPlayer, Infuse, and VidHub are still available as external players.
+**The built-in player is on by default.** No other app is required. To use SenPlayer, Infuse, or VidHub, go to **Connections & Settings → Playback → Default Player**.
 
 ### App Store edition (iPhone, iPad, Mac)
 
@@ -185,7 +185,7 @@ After signing in, add and manage routes under “Connections & Settings → Emby
 
 ### Built-in Player
 
-Choose **Connections & Settings → Playback → Default Player → Built-in Player**. Start a title from its details, your library, or Continue Watching. The player syncs progress with Emby.
+Start a title from its details, your library, or Continue Watching. The player syncs progress with Emby.
 
 | Goal | How it works |
 | --- | --- |
