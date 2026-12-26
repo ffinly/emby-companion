@@ -190,7 +190,9 @@ Start a title from its details, your library, or Continue Watching. The player s
 | Goal | How it works |
 | --- | --- |
 | Start in full screen | Turn on **Start in Full Screen** in playback settings. Playback opens in a separate window by default. |
-| Watch consecutive episodes | **Autoplay Next Episode** is on by default. The player prefers the same resolution, then the same folder among matching versions. |
+| Watch consecutive episodes | **Autoplay Next Episode** is on by default. Autoplay and manual episode selection remember your choice for the session. If you pick 4K and an episode is only available in 1080p, playback switches back to 4K when available. |
+| Switch versions | When you switch versions of the same movie or episode, the player tries to continue from your current position. |
+| Adjust playback speed | Open the speed menu to see the available speeds for the current playback mode, up to 3×. |
 | Skip intros or credits | Both automatic options are off by default. You can skip manually when the player recognizes the corresponding markers. |
 | Pick an episode | The episode list shows progress and available video details. Click an episode to switch. |
 | Adjust subtitles | Size and position carry over to the next episode in the same playback session. |

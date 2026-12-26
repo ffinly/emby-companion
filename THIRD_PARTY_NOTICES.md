@@ -207,11 +207,11 @@ SOFTWARE.
 
 ## Emby Companion Built-in Player
 
-- [AetherEngine 7.86.0](https://github.com/superuser404notfound/AetherEngine/tree/7.86.0) · LGPL-3.0 with Apple Store / DRM Exception, unmodified.
-- [FFmpegBuild 4.2.2](https://github.com/superuser404notfound/FFmpegBuild/tree/4.2.2) · dynamically linked. [Sources, patches and build instructions](https://github.com/superuser404notfound/FFmpegBuild/blob/4.2.2/README.md).
-- [LibDovi 2.2.0](https://github.com/superuser404notfound/LibDovi/tree/2.2.0) · MIT. [libdovi](https://github.com/quietvoid/dovi_tool), Copyright (c) quietvoid and contributors.
+- [AetherEngine 7.87.0](https://github.com/superuser404notfound/AetherEngine/tree/7.87.0) · LGPL-3.0 with Apple Store / DRM Exception, unmodified.
+- [FFmpegBuild 4.4.0](https://github.com/superuser404notfound/FFmpegBuild/tree/4.4.0) · dynamically linked. [Sources, patches and build instructions](https://github.com/superuser404notfound/FFmpegBuild/blob/4.4.0/README.md).
+- [LibDovi 2.3.0](https://github.com/superuser404notfound/LibDovi/tree/2.3.0) · MIT. [libdovi](https://github.com/quietvoid/dovi_tool), Copyright (c) quietvoid and contributors.
 - [Anime4K](https://github.com/bloc97/Anime4K/tree/7684e9586f8dcc738af08a1cdceb024cc184f426) · MIT. Copyright (c) 2019-2021 bloc97.
-- FFmpeg 9.1, dav1d 1.5.5, zimg 3.0.6, libzvbi 0.2.46 · [Build record](https://github.com/superuser404notfound/FFmpegBuild/blob/4.2.2/BUILD-INFO.txt) · [Source modifications and third-party licenses](https://github.com/superuser404notfound/FFmpegBuild/blob/4.2.2/LICENSES/README.md).
+- FFmpeg 9.1, dav1d 1.5.5, zimg 3.0.6, libzvbi 0.2.46 · [Build record](https://github.com/superuser404notfound/FFmpegBuild/blob/4.4.0/BUILD-INFO.txt) · [Source modifications and third-party licenses](https://github.com/superuser404notfound/FFmpegBuild/blob/4.4.0/LICENSES/README.md).
 
 ### AetherEngine/LICENSE
 
