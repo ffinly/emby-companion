@@ -2,7 +2,7 @@
 
 The app’s proprietary license does not limit the rights granted under the original licenses of third-party components.
 
-## Sparkle 2.11.1
+## Sparkle 2.11.2
 
 The GitHub edition for macOS uses [Sparkle](https://sparkle-project.org/) for software updates. Sparkle’s MIT license and the third-party licenses included in its distribution are reproduced below in full.
 
