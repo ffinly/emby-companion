@@ -30,8 +30,6 @@ Emby 观影助手是一款免费的原生 Mac 应用。浏览影视榜单，同�
 
 除中国大陆和阿富汗外，其他 App Store 地区均可下载。 [App Store 下载](https://apps.apple.com/app/apple-store/id6839256973?pt=129864094&ct=github&mt=8)
 
-**TestFlight** 各地区均可通过邀请链接加入。测试版内购使用 Apple 沙盒，不会实际扣费。 [加入测试](https://testflight.apple.com/join/637gGQZd)
-
 Apple TV 版仍在开发中。
 
 ## 界面预览

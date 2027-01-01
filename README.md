@@ -30,8 +30,6 @@ This repository provides releases, documentation, and issue tracking. The app is
 
 The app is available in all App Store regions except mainland China and Afghanistan. [App Store download](https://apps.apple.com/app/apple-store/id6839256973?pt=129864094&ct=github&mt=8)
 
-**TestFlight** Testers from all regions can use the invitation link. In-app purchases in TestFlight use Apple’s sandbox and do not incur charges. [Join the beta](https://testflight.apple.com/join/637gGQZd)
-
 The Apple TV edition is still in development.
 
 ## Interface Preview
